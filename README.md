@@ -8,3 +8,4 @@ Une histoire, une actu, chaque jour à minuit.
 
 Pour corriger un texte, modifiez le fichier du jour. Pour retirer une actu, supprimez son fichier : le site affiche alors la précédente.
 - `sw.js`, `manifest.webmanifest`, `icones/` : installation sur l'écran d'accueil et lecture hors ligne.
+- `audio/` : la voix enregistrée des sujets en cours (Supertonic 3, licence OpenRAIL-M). `outils/voix.py` la fabrique.
