@@ -1,0 +1,327 @@
+{
+ "rub": "actu",
+ "cat": "Actualité",
+ "titre": "Ormuz : des pétroliers et deux récits",
+ "sujet": "Détroit d'Ormuz, entre l'Iran et Oman, 1er janvier 2027",
+ "intro": "L'Iran dit que des pétroliers ont sauté sur des mines. Au large d'Oman, un autre signale un projectile. Trois marins manquent. Qui peut vérifier ?",
+ "maj": "Informations arrêtées le 1er janvier à 22 h 30",
+ "court": [
+  "Le détroit d'Ormuz est une porte étroite entre l'Iran et Oman. Une grande part du pétrole mondial y passe en temps normal.",
+  "Selon l'armée iranienne, sept pétroliers y ont heurté des mines dans la nuit du 30 au 31 décembre, et d'autres le 1er janvier. Aucune source indépendante ne l'a confirmé. En décembre, les États-Unis avaient qualifié une annonce semblable de fausse.",
+  "Un fait est mieux établi. Le pétrolier Al Faya a été touché par un projectile, selon le gouvernement indien. Trois membres d'équipage manquent. Personne n'a revendiqué l'attaque.",
+  "Une réunion régionale est annoncée à Téhéran dimanche."
+ ],
+ "theme": {
+  "f": "#2b1a12",
+  "e": "#fbf0e4",
+  "a": "#ffad78",
+  "p": "#3b261b",
+  "clair": 0
+ },
+ "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"900\" height=\"1200\" viewBox=\"0 0 900 1200\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"ci\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1b1a33\"/><stop offset=\"0.4\" stop-color=\"#5a3348\"/><stop offset=\"0.75\" stop-color=\"#c9683f\"/><stop offset=\"1\" stop-color=\"#ffc27a\"/></linearGradient><linearGradient id=\"m1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#a85d4c\"/><stop offset=\"1\" stop-color=\"#d98b5e\"/></linearGradient><linearGradient id=\"m2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#5b3040\"/><stop offset=\"1\" stop-color=\"#8a4b47\"/></linearGradient><linearGradient id=\"eau\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1d6a70\"/><stop offset=\"0.18\" stop-color=\"#124d57\"/><stop offset=\"0.45\" stop-color=\"#0a2e39\"/><stop offset=\"1\" stop-color=\"#04141b\"/></linearGradient><linearGradient id=\"co\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3b3340\"/><stop offset=\"1\" stop-color=\"#16141f\"/></linearGradient><linearGradient id=\"ro\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#a8402c\"/><stop offset=\"1\" stop-color=\"#4a1b1c\"/></linearGradient><linearGradient id=\"bl\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#ffe3bd\"/><stop offset=\"0.25\" stop-color=\"#d9b9a2\"/><stop offset=\"1\" stop-color=\"#7d6a74\"/></linearGradient><linearGradient id=\"ray\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bff0e0\" stop-opacity=\"0.34\"/><stop offset=\"1\" stop-color=\"#bff0e0\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"bas\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#04141b\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#04141b\" stop-opacity=\"0.85\"/></linearGradient><radialGradient id=\"so\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#fff0c4\" stop-opacity=\"0.95\"/><stop offset=\"0.25\" stop-color=\"#ffcf87\" stop-opacity=\"0.6\"/><stop offset=\"1\" stop-color=\"#ff9d5c\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"mi\" cx=\"0.32\" cy=\"0.26\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#8d9a92\"/><stop offset=\"0.45\" stop-color=\"#46564f\"/><stop offset=\"1\" stop-color=\"#141f20\"/></radialGradient><radialGradient id=\"feu\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffdf8d\"/><stop offset=\"0.5\" stop-color=\"#ff7a35\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ff5a20\" stop-opacity=\"0\"/></radialGradient><filter id=\"f\" x=\"-30%\" y=\"-30%\" width=\"160%\" height=\"160%\"><feGaussianBlur stdDeviation=\"9\"/></filter></defs><rect width=\"900\" height=\"1200\" fill=\"#04141b\"/><rect width=\"900\" height=\"560\" fill=\"url(#ci)\"/><circle cx=\"215\" cy=\"455\" r=\"330\" fill=\"url(#so)\"/><circle cx=\"215\" cy=\"462\" r=\"38\" fill=\"#fff3d2\"/><g fill=\"#f0a070\" opacity=\".42\" filter=\"url(#f)\"><path d=\"M-80 250Q160 215 360 248T800 232Q600 280 360 276T-80 250Z\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;60 0;0 0\" dur=\"80s\" repeatCount=\"indefinite\" /></path><path d=\"M380 150Q620 118 980 156Q760 186 600 178T380 150Z\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-50 0;0 0\" dur=\"95s\" repeatCount=\"indefinite\" /></path><path d=\"M-40 350Q200 332 420 352Q240 372 -40 350Z\"/></g><path d=\"M0 470L70 432L120 448L190 404L250 440L330 398L400 436L470 410L560 446L640 400L720 432L800 392L900 430V560H0Z\" fill=\"url(#m1)\" opacity=\".75\"/><path d=\"M0 500L90 470L160 492L240 458L330 494L430 466L520 496L610 452L700 486L790 446L900 480V560H0Z\" fill=\"url(#m2)\"/><g fill=\"#ffb27a\" opacity=\".3\"><path d=\"M240 458L330 494L262 492Z\"/><path d=\"M610 452L580 468L600 494L630 496Z\"/><path d=\"M790 446L752 464L770 494L812 492Z\"/></g><g><path d=\"M822 512Q806 440 842 380T858 250Q900 200 960 190L960 250Q890 290 884 360T842 512Z\" fill=\"#241a2a\" opacity=\".62\" filter=\"url(#f)\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;12 0;0 0\" dur=\"17s\" repeatCount=\"indefinite\" /></path><circle cx=\"832\" cy=\"512\" r=\"34\" fill=\"url(#feu)\"><animate attributeName=\"opacity\" values=\"1;.55;.9;.6;1\" dur=\"5s\" repeatCount=\"indefinite\" /></circle><path d=\"M790 512H880L872 524H800Z\" fill=\"#1c1420\"/></g><rect y=\"520\" width=\"900\" height=\"60\" fill=\"#8a4f48\"/><rect y=\"520\" width=\"900\" height=\"3\" fill=\"#ffd9a0\" opacity=\".7\"/><g stroke=\"#ffd9a0\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".75\"><path d=\"M145 528H285\"><animate attributeName=\"opacity\" values=\"1;.35;1\" dur=\"3.0s\" repeatCount=\"indefinite\" /></path><path d=\"M171 535H259\"><animate attributeName=\"opacity\" values=\"1;.35;1\" dur=\"3.7s\" repeatCount=\"indefinite\" /></path><path d=\"M125 542H305\"><animate attributeName=\"opacity\" values=\"1;.35;1\" dur=\"4.4s\" repeatCount=\"indefinite\" /></path><path d=\"M157 549H273\"><animate attributeName=\"opacity\" values=\"1;.35;1\" dur=\"5.1s\" repeatCount=\"indefinite\" /></path></g><path d=\"M0 560Q60 552 120 560T240 560T360 560T480 560T600 560T720 560T840 560T960 560V1200H0Z\" fill=\"url(#eau)\"/><g fill=\"url(#ray)\"><path d=\"M-60 562H-10L250 1040H90Z\"><animate attributeName=\"opacity\" values=\".9;.35;.9\" dur=\"9s\" repeatCount=\"indefinite\" /></path><path d=\"M70 562H100L360 1040H220Z\"><animate attributeName=\"opacity\" values=\".9;.35;.9\" dur=\"11s\" repeatCount=\"indefinite\" /></path><path d=\"M560 562H586L846 1040H710Z\"><animate attributeName=\"opacity\" values=\".9;.35;.9\" dur=\"13s\" repeatCount=\"indefinite\" /></path><path d=\"M700 562H746L1006 1040H850Z\"><animate attributeName=\"opacity\" values=\".9;.35;.9\" dur=\"15s\" repeatCount=\"indefinite\" /></path></g><path d=\"M0 1090Q120 1040 260 1076T520 1066T760 1084T900 1050V1200H0Z\" fill=\"#0a2b33\"/><path d=\"M0 1140Q200 1096 420 1128T900 1106V1200H0Z\" fill=\"#051a21\"/><g><path d=\"M150 462H172L186 474H640V466H776L768 560H196Q170 520 150 462Z\" fill=\"url(#co)\"/><path d=\"M196 560H768L762 604Q758 614 744 614H236Q178 616 166 598Q160 584 190 582Z\" fill=\"url(#ro)\"/><path d=\"M150 462H172L186 474H640V466H776\" fill=\"none\" stroke=\"#ffcf95\" stroke-width=\"3.500\"/><path d=\"M152 468Q172 522 198 558\" fill=\"none\" stroke=\"#ffb675\" stroke-width=\"5\" opacity=\".85\"/><path d=\"M190 556H768\" stroke=\"#e8d9cc\" stroke-width=\"3\" opacity=\".55\"/><g stroke=\"#0d0b14\" stroke-width=\"2\" opacity=\".5\"><path d=\"M250 478V556\"/><path d=\"M315 478V556\"/><path d=\"M380 478V556\"/><path d=\"M445 478V556\"/><path d=\"M510 478V556\"/><path d=\"M575 478V556\"/></g><g stroke=\"#6d4b4c\" stroke-width=\"5\" fill=\"none\"><path d=\"M215 468H636\"/><path d=\"M230 462H630\" stroke=\"#e7a678\" stroke-width=\"2.500\"/></g><g fill=\"#4b3743\"><rect x=\"250\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"292\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"334\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"376\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"418\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"460\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"502\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"544\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"586\" y=\"460\" width=\"9\" height=\"14\"/><rect x=\"628\" y=\"460\" width=\"9\" height=\"14\"/></g><g stroke=\"#3a2a36\" stroke-width=\"5\" fill=\"none\"><path d=\"M430 472V418L478 446\"/><path d=\"M412 472V418L364 446\"/><path d=\"M180 470V424\"/></g><path d=\"M430 418L478 446M412 418L364 446\" stroke=\"#ffb675\" stroke-width=\"1.500\"/><circle cx=\"180\" cy=\"422\" r=\"4\" fill=\"#ffe9b0\"><animate attributeName=\"opacity\" values=\"1;.3;1\" dur=\"4s\" repeatCount=\"indefinite\" /></circle><path d=\"M656 466V398H738V466Z\" fill=\"url(#bl)\"/><path d=\"M644 398H752V380H644Z\" fill=\"url(#bl)\"/><path d=\"M668 380V362H726V380Z\" fill=\"url(#bl)\"/><path d=\"M742 466V404H768V466Z\" fill=\"#a9482f\"/><path d=\"M742 404H768V416H742Z\" fill=\"#2a1a22\"/><path d=\"M697 362V322M672 346H722M682 332H712M678 346V362M716 346V362\" stroke=\"#3a2a36\" stroke-width=\"4\"/><g fill=\"#2c2433\"><rect x=\"664\" y=\"410\" width=\"8\" height=\"7\"/><rect x=\"679\" y=\"410\" width=\"8\" height=\"7\"/><rect x=\"694\" y=\"410\" width=\"8\" height=\"7\"/><rect x=\"709\" y=\"410\" width=\"8\" height=\"7\"/><rect x=\"724\" y=\"410\" width=\"8\" height=\"7\"/><rect x=\"664\" y=\"426\" width=\"8\" height=\"7\"/><rect x=\"679\" y=\"426\" width=\"8\" height=\"7\"/><rect x=\"694\" y=\"426\" width=\"8\" height=\"7\"/><rect x=\"709\" y=\"426\" width=\"8\" height=\"7\"/><rect x=\"724\" y=\"426\" width=\"8\" height=\"7\"/><rect x=\"664\" y=\"442\" width=\"8\" height=\"7\"/><rect x=\"679\" y=\"442\" width=\"8\" height=\"7\"/><rect x=\"694\" y=\"442\" width=\"8\" height=\"7\"/><rect x=\"709\" y=\"442\" width=\"8\" height=\"7\"/><rect x=\"724\" y=\"442\" width=\"8\" height=\"7\"/><rect x=\"650\" y=\"385\" width=\"96\" height=\"7\"/></g><g fill=\"#ffe2a0\"><rect x=\"679\" y=\"426\" width=\"8\" height=\"7\"/><rect x=\"709\" y=\"410\" width=\"8\" height=\"7\"/></g><path d=\"M756 604q16-10 20-22v40q-8-10-20-18Z\" fill=\"#8c6a3a\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 5;0 0\" dur=\"9s\" repeatCount=\"indefinite\" /></g><path d=\"M0 560Q60 552 120 560T240 560T360 560T480 560T600 560T720 560T840 560T960 560\" fill=\"none\" stroke=\"#ffe0b0\" stroke-width=\"3\" opacity=\".7\"/><path d=\"M0 563Q60 555 120 563T240 563T360 563T480 563T600 563T720 563T840 563T960 563V580H0Z\" fill=\"#8fd6c8\" opacity=\".16\"/><g><path d=\"M418 802V1092\" stroke=\"#08161a\" stroke-width=\"9\"/><path d=\"M418 802V1092\" stroke=\"#5f766f\" stroke-width=\"5\" stroke-dasharray=\"13 7\"/><path d=\"M364 705L344 693\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M361 702L343 692\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M387 682L375 662\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M384 679L374 661\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M418 674L418 650\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M416 670L416 650\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M449 682L461 662\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M448 679L458 661\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M472 705L492 693\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M471 702L489 692\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M480 736L504 736\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M480 734L500 734\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M469 772L488 785\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M468 771L485 782\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M367 772L348 785\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M364 771L347 782\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M356 736L332 736\" stroke=\"#2a3a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M352 734L332 734\" stroke=\"#8ea79c\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><circle cx=\"418\" cy=\"736\" r=\"68\" fill=\"url(#mi)\"/><path d=\"M351 744Q418 766 485 744\" fill=\"none\" stroke=\"#0d1718\" stroke-width=\"5\" opacity=\".7\"/><path d=\"M364 702Q384 676 414 672\" fill=\"none\" stroke=\"#d2e6d8\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".65\"/><g fill=\"#0d1718\" opacity=\".7\"><circle cx=\"370\" cy=\"736\" r=\"3.500\"/><circle cx=\"394\" cy=\"742\" r=\"3.500\"/><circle cx=\"418\" cy=\"744\" r=\"3.500\"/><circle cx=\"442\" cy=\"742\" r=\"3.500\"/><circle cx=\"466\" cy=\"736\" r=\"3.500\"/></g><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-2.2 418 1092;2.2 418 1092;-2.2 418 1092\" dur=\"13s\" repeatCount=\"indefinite\" /></g><path d=\"M376 1118L388 1082H448L460 1118Z\" fill=\"#0c1d21\" stroke=\"#39524f\" stroke-width=\"3\"/><g fill=\"#cdeee0\"><circle cx=\"261\" cy=\"795\" r=\"1.5\" opacity=\"0.55\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;20 -25;0 0\" dur=\"16s\" repeatCount=\"indefinite\" /></circle><circle cx=\"112\" cy=\"674\" r=\"1.5\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;25 -31;0 0\" dur=\"26s\" repeatCount=\"indefinite\" /></circle><circle cx=\"803\" cy=\"670\" r=\"1.5\" opacity=\"0.55\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;25 -29;0 0\" dur=\"18s\" repeatCount=\"indefinite\" /></circle><circle cx=\"818\" cy=\"728\" r=\"1.5\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;14 -40;0 0\" dur=\"24s\" repeatCount=\"indefinite\" /></circle><circle cx=\"846\" cy=\"773\" r=\"2\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;13 -31;0 0\" dur=\"18s\" repeatCount=\"indefinite\" /></circle><circle cx=\"662\" cy=\"1014\" r=\"2\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;18 -19;0 0\" dur=\"20s\" repeatCount=\"indefinite\" /></circle><circle cx=\"538\" cy=\"767\" r=\"1.5\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;23 -32;0 0\" dur=\"15s\" repeatCount=\"indefinite\" /></circle><circle cx=\"857\" cy=\"920\" r=\"2\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;17 -22;0 0\" dur=\"25s\" repeatCount=\"indefinite\" /></circle><circle cx=\"339\" cy=\"1031\" r=\"2.6\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;21 -27;0 0\" dur=\"23s\" repeatCount=\"indefinite\" /></circle><circle cx=\"315\" cy=\"860\" r=\"2\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;15 -31;0 0\" dur=\"18s\" repeatCount=\"indefinite\" /></circle><circle cx=\"852\" cy=\"662\" r=\"1.5\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;22 -20;0 0\" dur=\"18s\" repeatCount=\"indefinite\" /></circle><circle cx=\"551\" cy=\"913\" r=\"2.6\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;18 -36;0 0\" dur=\"24s\" repeatCount=\"indefinite\" /></circle><circle cx=\"220\" cy=\"674\" r=\"2\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;22 -32;0 0\" dur=\"16s\" repeatCount=\"indefinite\" /></circle><circle cx=\"384\" cy=\"863\" r=\"2.6\" opacity=\"0.55\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;18 -20;0 0\" dur=\"22s\" repeatCount=\"indefinite\" /></circle><circle cx=\"223\" cy=\"805\" r=\"1.5\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;15 -32;0 0\" dur=\"26s\" repeatCount=\"indefinite\" /></circle><circle cx=\"616\" cy=\"955\" r=\"1.5\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;18 -35;0 0\" dur=\"18s\" repeatCount=\"indefinite\" /></circle><circle cx=\"490\" cy=\"653\" r=\"1.5\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;10 -31;0 0\" dur=\"25s\" repeatCount=\"indefinite\" /></circle><circle cx=\"711\" cy=\"807\" r=\"1.5\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;17 -30;0 0\" dur=\"16s\" repeatCount=\"indefinite\" /></circle><circle cx=\"813\" cy=\"973\" r=\"2\" opacity=\"0.55\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;10 -31;0 0\" dur=\"23s\" repeatCount=\"indefinite\" /></circle><circle cx=\"216\" cy=\"867\" r=\"2\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;16 -28;0 0\" dur=\"23s\" repeatCount=\"indefinite\" /></circle><circle cx=\"182\" cy=\"809\" r=\"2.6\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;19 -39;0 0\" dur=\"21s\" repeatCount=\"indefinite\" /></circle><circle cx=\"193\" cy=\"826\" r=\"2\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;26 -37;0 0\" dur=\"21s\" repeatCount=\"indefinite\" /></circle><circle cx=\"232\" cy=\"857\" r=\"1.5\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;9 -39;0 0\" dur=\"14s\" repeatCount=\"indefinite\" /></circle><circle cx=\"774\" cy=\"726\" r=\"2.6\" opacity=\"0.55\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;12 -21;0 0\" dur=\"14s\" repeatCount=\"indefinite\" /></circle><circle cx=\"579\" cy=\"891\" r=\"2.6\" opacity=\"0.25\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;18 -39;0 0\" dur=\"15s\" repeatCount=\"indefinite\" /></circle><circle cx=\"874\" cy=\"910\" r=\"2\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;14 -25;0 0\" dur=\"17s\" repeatCount=\"indefinite\" /></circle><circle cx=\"267\" cy=\"864\" r=\"2\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;9 -33;0 0\" dur=\"20s\" repeatCount=\"indefinite\" /></circle><circle cx=\"474\" cy=\"767\" r=\"2.6\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;14 -25;0 0\" dur=\"17s\" repeatCount=\"indefinite\" /></circle><circle cx=\"52\" cy=\"658\" r=\"2\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;15 -24;0 0\" dur=\"17s\" repeatCount=\"indefinite\" /></circle><circle cx=\"810\" cy=\"758\" r=\"2\" opacity=\"0.4\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;12 -30;0 0\" dur=\"14s\" repeatCount=\"indefinite\" /></circle></g><rect y=\"640\" width=\"900\" height=\"560\" fill=\"url(#bas)\"/></svg>",
+ "corps": [
+  {
+   "t": "p",
+   "x": "Golfe d'Oman, dans la nuit du 31 décembre au 1er janvier. Il est 2 h 56, heure locale. À près de 17 kilomètres au nord du port de Sohar, une explosion secoue un pétrolier. Son capitaine la situe sur le côté gauche du navire. Il parle d'un projectile inconnu.[1][2]"
+  },
+  {
+   "t": "p",
+   "x": "L'alerte part d'un bureau britannique qui veille sur la navigation dans la région. Il ne nomme ni le navire, ni l'auteur du tir.[2] Ces mêmes jours, l'Iran raconte une autre histoire. Celle de pétroliers qui brûlent après avoir heurté des mines."
+  },
+  {
+   "t": "h",
+   "x": "Ce que dit l'Iran"
+  },
+  {
+   "t": "p",
+   "x": "La marine de l'armée iranienne annonce d'abord sept pétroliers en feu. Cela se serait passé entre mercredi 23 h 30 et jeudi 2 heures, heure locale, à l'est du détroit d'Ormuz. Elle porte le total à treize en deux nuits.[3][4]"
+  },
+  {
+   "t": "p",
+   "x": "Vendredi, quatre autres navires s'ajoutent. Deux sont annoncés par l'armée, deux par les Gardiens de la révolution, l'autre force militaire du pays.[3] Selon Téhéran, ces navires étaient en infraction. Ils auraient coupé leur signal de position, puis seraient entrés dans une zone interdite sans accord.[2]"
+  },
+  {
+   "t": "p",
+   "x": "L'Iran ne donne aucun nom de navire, aucun pavillon, aucun bilan. Ces chiffres viennent uniquement de ses militaires, et ils n'ont pas pu être vérifiés.[3][5]"
+  },
+  {
+   "t": "h",
+   "x": "Ce que disent les autres"
+  },
+  {
+   "t": "mythe",
+   "tf": "La version iranienne",
+   "tv": "La version américaine",
+   "f": "Le détroit est géré selon l'ordre fixé par les forces armées iraniennes. Les navires qui s'en écartent rencontrent des mines. Les promesses de Donald Trump ne garantissent aucun passage sûr.[3][4]",
+   "v": "Aucun navire n'a jamais heurté de mine dans les couloirs reconnus. Les routes principales ont été déminées. C'était la réponse de l'armée américaine, le 13 décembre, à une annonce du même type.[6]"
+  },
+  {
+   "t": "p",
+   "x": "Attention à un détail. Les Américains parlent des couloirs reconnus. Les Iraniens parlent d'une zone interdite, à l'est. Les deux phrases ne décrivent donc pas forcément le même endroit. Dans les articles que nous avons lus, nous n'avons pas trouvé de réponse américaine précise sur les navires du 31 décembre."
+  },
+  {
+   "t": "p",
+   "x": "Autre démenti, sur un autre sujet. Dans la nuit, des habitants ont entendu des explosions à Bandar Abbas et sur l'île de Qeshm, sur la côte iranienne. L'armée américaine dit n'avoir mené aucune action. Les autorités iraniennes démentent aussi toute frappe.[7]"
+  },
+  {
+   "t": "h",
+   "x": "Le navire dont on connaît le nom"
+  },
+  {
+   "t": "p",
+   "x": "Un cas est mieux documenté. L'Al Faya est un très grand pétrolier, sous pavillon du Liberia. Le 31 décembre, il a été touché par un projectile, selon le ministre indien de la Marine marchande, Sarbananda Sonowal. Treize marins indiens étaient à bord.[8]"
+  },
+  {
+   "t": "gros",
+   "n": "3",
+   "x": "membres d'équipage manquaient à l'appel, dont deux Indiens, selon le ministre indien, dans un message du 31 décembre."
+  },
+  {
+   "t": "p",
+   "x": "Est-ce le pétrolier de Sohar ? Le jour et le type d'attaque se ressemblent. Mais les sources que nous avons lues ne le confirment pas. Le bureau britannique, lui, ne signalait aucune victime.[2] {{débattu|Le lien entre les deux alertes reste à établir. Aucune des sources consultées ne dit qu'il s'agit du même navire, ni ne désigne un responsable.}}"
+  },
+  {
+   "t": "carte",
+   "b": [
+    46,
+    20,
+    66,
+    32
+   ],
+   "pts": [
+    [
+     56.3,
+     27.2,
+     "Bandar Abbas"
+    ],
+    [
+     56.7,
+     24.5,
+     "Sohar"
+    ],
+    [
+     56.35,
+     25.1,
+     "Fujairah"
+    ],
+    [
+     51.4,
+     26.0,
+     "Golfe"
+    ],
+    [
+     58.6,
+     23.6,
+     "Mascate"
+    ]
+   ],
+   "titre": "Le détroit d'Ormuz est le passage courbe au sud de Bandar Abbas"
+  },
+  {
+   "t": "h",
+   "x": "Pourquoi c'est si difficile à vérifier"
+  },
+  {
+   "t": "img",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 600\"><defs><clipPath id=\"k30\"><rect x=\"30\" y=\"92\" width=\"410\" height=\"410\" rx=\"18\"/></clipPath><clipPath id=\"k460\"><rect x=\"460\" y=\"92\" width=\"410\" height=\"410\" rx=\"18\"/></clipPath><linearGradient id=\"cf\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7a4a4a\"/><stop offset=\"0.5\" stop-color=\"#f0a468\"/></linearGradient><linearGradient id=\"ef\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2a7f83\"/><stop offset=\"1\" stop-color=\"#0a2e39\"/></linearGradient></defs><rect width=\"900\" height=\"600\" fill=\"#2b1a12\"/><text x=\"450\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\">Deux causes, deux traces</text><g clip-path=\"url(#k30)\"><rect x=\"30\" y=\"92\" width=\"410\" height=\"410\" fill=\"url(#cf)\"/><rect x=\"30\" y=\"286\" width=\"410\" height=\"230\" fill=\"url(#ef)\"/><g><path d=\"M92 230H382L374 286H122Q102 260 92 230Z\" fill=\"#3c3947\"/><path d=\"M122 286H374L368 322H136Q114 318 122 286Z\" fill=\"#a8402c\"/><path d=\"M308 230V178H354V230Z\" fill=\"#f0ddc8\"/><path d=\"M300 178H362V166H300Z\" fill=\"#f0ddc8\"/><path d=\"M358 230V190H372V230Z\" fill=\"#a8402c\"/><path d=\"M112 225H302\" stroke=\"#8d6d62\" stroke-width=\"5\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 4;0 0\" dur=\"6s\" repeatCount=\"indefinite\" /></g><path d=\"M230 420V500\" stroke=\"#c9d8cf\" stroke-width=\"4\" stroke-dasharray=\"8 5\"/><path d=\"M230 394L192 380\" stroke=\"#1a2626\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M230 394L207 361\" stroke=\"#1a2626\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M230 394L230 354\" stroke=\"#1a2626\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M230 394L253 361\" stroke=\"#1a2626\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M230 394L268 380\" stroke=\"#1a2626\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"394\" r=\"28\" fill=\"#1f2d2c\" stroke=\"#9fb5aa\" stroke-width=\"3\"/><circle cx=\"230\" cy=\"338\" r=\"16\" fill=\"none\" stroke=\"#ffd36b\" stroke-width=\"6\"><animate attributeName=\"r\" values=\"14;44;14\" dur=\"3.4s\" repeatCount=\"indefinite\" /><animate attributeName=\"opacity\" values=\"1;.15;1\" dur=\"3.4s\" repeatCount=\"indefinite\" /></circle></g><text x=\"235\" y=\"544\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#ffb37a\">La mine</text><text x=\"235\" y=\"584\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#fbf0e4\">Dans l'eau, sous la coque</text><g clip-path=\"url(#k460)\"><rect x=\"460\" y=\"92\" width=\"410\" height=\"410\" fill=\"url(#cf)\"/><rect x=\"460\" y=\"286\" width=\"410\" height=\"230\" fill=\"url(#ef)\"/><g><path d=\"M540 230H830L822 286H570Q550 260 540 230Z\" fill=\"#3c3947\"/><path d=\"M570 286H822L816 322H584Q562 318 570 286Z\" fill=\"#a8402c\"/><path d=\"M756 230V178H802V230Z\" fill=\"#f0ddc8\"/><path d=\"M748 178H810V166H748Z\" fill=\"#f0ddc8\"/><path d=\"M806 230V190H820V230Z\" fill=\"#a8402c\"/><path d=\"M560 225H750\" stroke=\"#8d6d62\" stroke-width=\"5\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 4;0 0\" dur=\"6s\" repeatCount=\"indefinite\" /></g><path id=\"tr\" d=\"M466 120Q560 150 624 256\" fill=\"none\" stroke=\"#ffd36b\" stroke-width=\"4\" stroke-dasharray=\"10 9\"/><g><path d=\"M-22-6H8L22 0L8 6H-22Z\" fill=\"#1d1520\"/><animateMotion dur=\"3.4s\" repeatCount=\"indefinite\" rotate=\"auto\" path=\"M466 120Q560 150 624 256\"/></g><circle cx=\"626\" cy=\"260\" r=\"16\" fill=\"none\" stroke=\"#ffd36b\" stroke-width=\"6\"><animate attributeName=\"r\" values=\"14;44;14\" dur=\"3.4s\" repeatCount=\"indefinite\" /><animate attributeName=\"opacity\" values=\"1;.15;1\" dur=\"3.4s\" repeatCount=\"indefinite\" /></circle></g><text x=\"665\" y=\"544\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"33\" font-weight=\"700\" fill=\"#ffb37a\">Le projectile</text><text x=\"665\" y=\"584\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#fbf0e4\">Par les airs, sur le côté</text></svg>",
+   "alt": "Deux coupes d'un même pétrolier. À gauche, une mine ancrée au fond touche le dessous de la coque. À droite, un projectile arrive par les airs et touche le côté.",
+   "leg": "Schéma de principe. Il ne représente aucun navire précis."
+  },
+  {
+   "t": "p",
+   "x": "Une mine frappe d'en dessous, sans tireur visible. Un projectile arrive par le côté. Pour trancher, il faut examiner la coque. Or les navires en cause ne sont pas identifiés."
+  },
+  {
+   "t": "p",
+   "x": "Il y a aussi les absents. Les gros navires émettent en permanence leur nom et leur position. Beaucoup coupent ce signal près d'Ormuz. Un site de suivi compte ainsi bien moins de passages à l'écran que dans la réalité.[9]"
+  },
+  {
+   "t": "img",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 600\"><defs><linearGradient id=\"mr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1f6a72\"/><stop offset=\"1\" stop-color=\"#0d3b46\"/></linearGradient></defs><rect width=\"900\" height=\"600\" fill=\"#0c2a33\"/><text x=\"450\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#fff\">Un navire peut disparaître des écrans</text><rect x=\"30\" y=\"92\" width=\"400\" height=\"416\" rx=\"20\" fill=\"#06181d\" stroke=\"#3d6a6c\" stroke-width=\"5\"/><g fill=\"none\" stroke=\"#1f5a50\" stroke-width=\"2\"><circle cx=\"230\" cy=\"300\" r=\"60\"/><circle cx=\"230\" cy=\"300\" r=\"120\"/><circle cx=\"230\" cy=\"300\" r=\"180\"/><path d=\"M50 300H410M230 112V488\"/></g><path d=\"M230 300L230 120A180 180 0 0 1 357 173Z\" fill=\"#7df0b0\" opacity=\".18\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 230 300;360 230 300\" dur=\"8s\" repeatCount=\"indefinite\" /></path><circle cx=\"150\" cy=\"210\" r=\"12\" fill=\"#7df0b0\"><animate attributeName=\"opacity\" values=\"1;.4;1\" dur=\"2.6s\" repeatCount=\"indefinite\" /></circle><circle cx=\"318\" cy=\"388\" r=\"12\" fill=\"#7df0b0\"><animate attributeName=\"opacity\" values=\"1;.4;1\" dur=\"2.6s\" repeatCount=\"indefinite\" /></circle><rect x=\"470\" y=\"92\" width=\"400\" height=\"416\" rx=\"20\" fill=\"url(#mr)\"/><g><path d=\"M500 200H612L606 226H514Z\" fill=\"#ffb37a\"/><path d=\"M582 200V176H602V200Z\" fill=\"#ffb37a\"/><circle cx=\"592\" cy=\"164\" r=\"8\" fill=\"none\" stroke=\"#7df0b0\" stroke-width=\"4\"><animate attributeName=\"r\" values=\"6;26;6\" dur=\"2.6s\" repeatCount=\"indefinite\" /><animate attributeName=\"opacity\" values=\"1;.2;1\" dur=\"2.6s\" repeatCount=\"indefinite\" /></circle><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 4;0 0\" dur=\"5s\" repeatCount=\"indefinite\" /></g><g><path d=\"M720 180H832L826 206H734Z\" fill=\"#8ba5a8\"/><path d=\"M802 180V156H822V180Z\" fill=\"#8ba5a8\"/><path d=\"M800 130l24 20m0-20l-24 20\" stroke=\"#ff8a70\" stroke-width=\"5\" stroke-linecap=\"round\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 4;0 0\" dur=\"6s\" repeatCount=\"indefinite\" /></g><g><path d=\"M600 310H712L706 336H614Z\" fill=\"#8ba5a8\"/><path d=\"M682 310V286H702V310Z\" fill=\"#8ba5a8\"/><path d=\"M680 260l24 20m0-20l-24 20\" stroke=\"#ff8a70\" stroke-width=\"5\" stroke-linecap=\"round\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 4;0 0\" dur=\"7s\" repeatCount=\"indefinite\" /></g><g><path d=\"M712 430H824L818 456H726Z\" fill=\"#ffb37a\"/><path d=\"M794 430V406H814V430Z\" fill=\"#ffb37a\"/><circle cx=\"804\" cy=\"394\" r=\"8\" fill=\"none\" stroke=\"#7df0b0\" stroke-width=\"4\"><animate attributeName=\"r\" values=\"6;26;6\" dur=\"2.6s\" repeatCount=\"indefinite\" /><animate attributeName=\"opacity\" values=\"1;.2;1\" dur=\"2.6s\" repeatCount=\"indefinite\" /></circle><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 4;0 0\" dur=\"6s\" repeatCount=\"indefinite\" /></g><g><path d=\"M496 420H608L602 446H510Z\" fill=\"#8ba5a8\"/><path d=\"M578 420V396H598V420Z\" fill=\"#8ba5a8\"/><path d=\"M576 370l24 20m0-20l-24 20\" stroke=\"#ff8a70\" stroke-width=\"5\" stroke-linecap=\"round\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 4;0 0\" dur=\"8s\" repeatCount=\"indefinite\" /></g><text x=\"230\" y=\"560\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#fbf0e4\">À l'écran : deux</text><text x=\"670\" y=\"560\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#fbf0e4\">En mer : cinq</text></svg>",
+   "alt": "À gauche, un écran de suivi montre deux points verts. À droite, la même zone compte cinq navires, dont trois ont coupé leur signal.",
+   "leg": "Exemple imaginaire : trois navires sur cinq n'émettent plus."
+  },
+  {
+   "t": "h",
+   "x": "Comment on en est arrivé là"
+  },
+  {
+   "t": "p",
+   "x": "Ormuz n'a que 34 kilomètres de large à son point le plus étroit. Avant la guerre, environ un cinquième à un quart du pétrole transporté par mer y passait.[10]"
+  },
+  {
+   "t": "frise",
+   "items": [
+    [
+     "28 février 2026",
+     "Les États-Unis et Israël attaquent l'Iran. Le trafic dans le détroit s'effondre."
+    ],
+    [
+     "8 avril",
+     "Un cessez-le-feu temporaire est conclu."
+    ],
+    [
+     "13 avril",
+     "Les États-Unis commencent à bloquer les ports iraniens. Levé fin mai, le blocus reprend en juillet."
+    ],
+    [
+     "17 juin",
+     "Washington et Téhéran signent un accord provisoire. Il se rompt le 8 juillet."
+    ],
+    [
+     "25 août",
+     "Des responsables américains disent les couloirs de navigation déminés."
+    ],
+    [
+     "Décembre",
+     "Un centre maritime international recense 22 navires attaqués dans le mois."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Cette chronologie est celle de l'encyclopédie Wikipédia, sauf le dernier chiffre, donné par un centre lié à une coalition navale que dirigent les États-Unis.[1][4][10] L'armée américaine affirme de son côté avoir aidé plus de 4 500 navires marchands à passer.[5]"
+  },
+  {
+   "t": "h",
+   "x": "Ce que cela change à la pompe"
+  },
+  {
+   "t": "p",
+   "x": "Le baril de Brent, le pétrole qui sert de référence, a bondi de 7 % le 31 décembre. Ce jour-là, la presse américaine venait de rapporter que Donald Trump étudiait une reprise des frappes.[3][11]"
+  },
+  {
+   "t": "barres",
+   "titre": "Prix du baril de Brent, en dollars",
+   "items": [
+    [
+     "Fin 2025",
+     60.85,
+     "60,85",
+     0
+    ],
+    [
+     "27 février, veille de la guerre",
+     72.48,
+     "72,48",
+     0
+    ],
+    [
+     "31 mars, sommet de l'année",
+     118.35,
+     "118,35",
+     0
+    ],
+    [
+     "31 décembre 2026",
+     90.33,
+     "90,33",
+     1
+    ]
+   ],
+   "note": "Cours de clôture, d'après Clash Report et Edge Consultancy."
+  },
+  {
+   "t": "p",
+   "x": "Sur l'année, la hausse atteint environ 48 %.[11][12]"
+  },
+  {
+   "t": "h",
+   "x": "Ce qu'il faut surveiller"
+  },
+  {
+   "t": "p",
+   "x": "D'abord, le sort des trois marins de l'Al Faya. Ensuite, dimanche 3 janvier. L'Iran annonce une réunion à Téhéran avec les ministres du Pakistan, du Qatar, de la Turquie, de l'Arabie saoudite et de l'Égypte.[13]"
+  },
+  {
+   "t": "p",
+   "x": "Il y a aussi Washington. Donald Trump dit que l'Iran se conduit mal, mais que rien n'est imminent. Le ministre iranien Abbas Araghchi répond que son pays est prêt pour la guerre.[7]"
+  },
+  {
+   "t": "p",
+   "x": "Enfin, une règle iranienne prend effet. Tout navire qui fait escale en Israël à partir du 1er janvier serait interdit d'Ormuz pendant deux ans. On ignore comment l'Iran compte le contrôler.[14]"
+  }
+ ],
+ "retenir": "L'Iran affirme que des pétroliers ont heurté des mines près d'Ormuz. Aucune source indépendante ne l'a confirmé. L'Inde, elle, signale trois disparus après un tir sur le pétrolier Al Faya, le 31 décembre. L'auteur reste inconnu.",
+ "raconter": "Près d'Ormuz, des pétroliers coupent leur signal de position et disparaissent des écrans. Alors, quand l'Iran annonce que treize d'entre eux ont brûlé en deux nuits, aucune source indépendante ne le confirme. Et Téhéran n'a donné aucun nom de navire.",
+ "quiz": [
+  {
+   "q": "Selon l'Iran, qu'est-ce qui a mis le feu aux pétroliers ?",
+   "r": [
+    "Des mines en mer",
+    "Un missile américain",
+    "Une collision dans le brouillard"
+   ],
+   "b": 0,
+   "x": "L'armée iranienne parle de mines dans une zone interdite. Aucune source indépendante ne l'a confirmé."
+  },
+  {
+   "q": "Qu'a signalé le pétrolier au large de Sohar ?",
+   "r": [
+    "Une panne de moteur",
+    "Une mine flottante",
+    "Un projectile inconnu"
+   ],
+   "b": 2,
+   "x": "Son capitaine a décrit une explosion sur le côté gauche. Le bureau britannique qui a diffusé l'alerte n'a désigné aucun auteur."
+  }
+ ],
+ "sources": [
+  [
+   "Projectile Causes Explosion on Tanker off Oman's Sohar, The Defense Post, 1er janvier 2027",
+   "https://thedefensepost.com/2027/01/01/projectile-causes-explosion-on-tanker-off-omans-sohar-ukmto-says/"
+  ],
+  [
+   "Iran says 2 oil tankers caught fire after striking naval mine, Anadolu via Pakistan Today, 1er janvier 2027",
+   "https://www.pakistantoday.com.pk/2027/01/01/iran-says-2-oil-tankers-caught-fire-after-striking-naval-mine-in-strait-of-hormuz"
+  ],
+  [
+   "Iran says 4 more tankers ablaze in Hormuz, NationPress (Inde), 1er janvier 2027",
+   "https://www.nationpress.com/international/iran-says-4-more-tankers-ablaze-in-hormuz"
+  ],
+  [
+   "Détroit d'Ormuz : sept pétroliers « en infraction » prennent feu, La Presse (Tunisie), 1er janvier 2027",
+   "https://www.lapresse.tn/2027/01/01/detroit-dormuz-sept-petroliers-en-infraction-prennent-feu-apres-avoir-heurte-des-mines"
+  ],
+  [
+   "US-Iran tensions: 7 key updates, Gulf News (Émirats), 1er janvier 2027",
+   "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+  ],
+  [
+   "US denies any ships hit after Iran claims mines hit five tankers, Al Arabiya, 14 décembre 2026",
+   "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
+  ],
+  [
+   "L'Iran et les États-Unis démentent toute activité militaire, Euronews, 1er janvier 2027",
+   "https://fr.euronews.com/2027/01/01/liran-et-les-etats-unis-dementent-toute-activite-militaire-apres-des-explosions-non-identi"
+  ],
+  [
+   "Two Indian seafarers missing after projectile strikes oil tanker, The Week (Inde), 1er janvier 2027",
+   "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html"
+  ],
+  [
+   "Strait of Hormuz Timeline, hormuz.now, consulté le 1er janvier 2027",
+   "https://hormuz.now/timeline"
+  ],
+  [
+   "2026 Strait of Hormuz crisis, Wikipédia, version du 28 décembre 2026",
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+  ],
+  [
+   "Brent's war year, Clash Report, 31 décembre 2026",
+   "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa"
+  ],
+  [
+   "Annual Commodities Summary, Edge Consultancy (Koweït), 1er janvier 2027",
+   "https://edgeconsultancykw.com/annual-commodities-summary-2026/"
+  ],
+  [
+   "World News Roundup, Dainik Jagran (Inde), 1er janvier 2027",
+   "https://english.dainikjagranmpcg.com/international/world-news-roundup-new-year-2027-celebrations-trumps-canada-tariff/article-55759"
+  ],
+  [
+   "Iran : exclusion de Hormuz pour deux ans, TNFX, 11 décembre 2026",
+   "https://tnfx.co/fr/hormuz-two-year-ship-ban-tanker-mine-oil-december-2026/"
+  ]
+ ]
+}
