@@ -1,0 +1,228 @@
+{
+ "rub": "histoire",
+ "cat": "Sciences",
+ "titre": "La photo 51 n'était pas un coup de chance",
+ "sujet": "Rosalind Franklin et l'ADN, King's College, Londres, mai 1952",
+ "intro": "Une croix floue sur un film. Cette image a aidé à percer la forme de l'ADN. En 2026, deux chercheurs ont rouvert les carnets de Rosalind Franklin.",
+ "court": [
+  "En mai 1952, à Londres, Rosalind Franklin et son étudiant Raymond Gosling obtiennent une image célèbre, la photo 51. Une croix y trahit la forme de l'ADN : une hélice.",
+  "En janvier 1953, un collègue la montre à James Watson sans qu'elle le sache. Le modèle de Watson et Crick paraît en avril.",
+  "On a longtemps raconté que Franklin n'avait pas compris son image. Une étude publiée en 2026 dit le contraire : elle avait refait exprès une photo ratée, parce qu'elle savait ce qu'elle cherchait.",
+  "Elle est morte en 1958. Le Nobel de 1962 a récompensé Watson, Crick et Wilkins."
+ ],
+ "theme": {
+  "f": "#e6eee6",
+  "e": "#14231c",
+  "a": "#0d5f4a",
+  "p": "#d5e2d6",
+  "clair": 1
+ },
+ "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"900\" height=\"1200\" viewBox=\"0 0 900 1200\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"mu\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0c1a1c\"/><stop offset=\"0.6\" stop-color=\"#16302f\"/><stop offset=\"1\" stop-color=\"#0e2022\"/></linearGradient><radialGradient id=\"ha\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#c9ffe6\" stop-opacity=\"0.5\"/><stop offset=\"0.45\" stop-color=\"#5fcfae\" stop-opacity=\"0.2\"/><stop offset=\"1\" stop-color=\"#5fcfae\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"fi\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#eafff4\"/><stop offset=\"0.16\" stop-color=\"#8fc9b4\"/><stop offset=\"0.45\" stop-color=\"#3c6e66\"/><stop offset=\"0.8\" stop-color=\"#1d3f40\"/><stop offset=\"1\" stop-color=\"#142d30\"/></radialGradient><linearGradient id=\"la\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe3a3\"/><stop offset=\"0.35\" stop-color=\"#c98f42\"/><stop offset=\"1\" stop-color=\"#4f3216\"/></linearGradient><linearGradient id=\"ac\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dfe9e6\"/><stop offset=\"0.35\" stop-color=\"#8aa19e\"/><stop offset=\"1\" stop-color=\"#2c4043\"/></linearGradient><linearGradient id=\"ta\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6b4630\"/><stop offset=\"1\" stop-color=\"#2a1a16\"/></linearGradient><linearGradient id=\"ba\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a1414\" stop-opacity=\"0\"/><stop offset=\"0.5\" stop-color=\"#0a1414\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#0a1414\" stop-opacity=\"0.95\"/></linearGradient><linearGradient id=\"ve\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1a2c4a\"/><stop offset=\"1\" stop-color=\"#4b5f84\"/></linearGradient><linearGradient id=\"ra\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#d9ffef\" stop-opacity=\"0.0\"/><stop offset=\"1\" stop-color=\"#d9ffef\" stop-opacity=\"0.9\"/></linearGradient><radialGradient id=\"pt\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#f6fff9\"/><stop offset=\"0.5\" stop-color=\"#dcf7ea\" stop-opacity=\"0.8\"/><stop offset=\"1\" stop-color=\"#dcf7ea\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"900\" height=\"1200\" fill=\"#0a1414\"/><rect width=\"900\" height=\"860\" fill=\"url(#mu)\"/><g stroke=\"#2b4d4b\" stroke-width=\"2\" opacity=\".5\"><path d=\"M0 40H900\"/><path d=\"M0 118H900\"/><path d=\"M0 196H900\"/><path d=\"M0 274H900\"/><path d=\"M0 352H900\"/><path d=\"M0 430H900\"/><path d=\"M0 508H900\"/><path d=\"M0 586H900\"/><path d=\"M0 664H900\"/><path d=\"M0 742H900\"/><path d=\"M30 0V820\"/><path d=\"M135 0V820\"/><path d=\"M240 0V820\"/><path d=\"M345 0V820\"/><path d=\"M450 0V820\"/><path d=\"M555 0V820\"/><path d=\"M660 0V820\"/><path d=\"M765 0V820\"/><path d=\"M870 0V820\"/></g><rect x=\"716\" y=\"120\" width=\"250\" height=\"330\" fill=\"#0b1719\"/><rect x=\"730\" y=\"134\" width=\"230\" height=\"302\" fill=\"url(#ve)\"/><path d=\"M730 436V380H760V362H790V384H812V340L820 322L828 340V392H860V370H900V436Z\" fill=\"#131f36\"/><g fill=\"#ffd98c\"><rect x=\"740\" y=\"396\" width=\"5\" height=\"6\"/><rect x=\"770\" y=\"378\" width=\"5\" height=\"6\"/><rect x=\"798\" y=\"400\" width=\"5\" height=\"6\"/><rect x=\"842\" y=\"404\" width=\"5\" height=\"6\"/><rect x=\"870\" y=\"384\" width=\"5\" height=\"6\"/></g><g stroke=\"#0b1719\" stroke-width=\"9\"><path d=\"M846 134V436M730 284H960\"/></g><path d=\"M706 452H900V466H706Z\" fill=\"#274240\"/><path d=\"M0 330H190V344H0Z\" fill=\"#274240\"/><g opacity=\".95\"><path d=\"M24 330V268H34V246H52V268H62V330Z\" fill=\"#35696a\"/><path d=\"M28 300H58V328H28Z\" fill=\"#8fd1bb\" opacity=\".6\"/><path d=\"M84 330L102 282V254H118V282L136 330Z\" fill=\"#416f72\"/><path d=\"M92 312H128L134 328H86Z\" fill=\"#e0a25c\" opacity=\".7\"/><rect x=\"152\" y=\"258\" width=\"24\" height=\"72\" rx=\"4\" fill=\"#6b4630\"/><rect x=\"156\" y=\"276\" width=\"16\" height=\"22\" fill=\"#e8dcc0\"/></g><g transform=\"translate(56 79) scale(.88)\"><circle cx=\"468\" cy=\"390\" r=\"430\" fill=\"url(#ha)\"><animate attributeName=\"opacity\" values=\"1;.72;1\" dur=\"8s\" repeatCount=\"indefinite\" /></circle><circle cx=\"468\" cy=\"390\" r=\"246\" fill=\"#08110f\"/><circle cx=\"468\" cy=\"390\" r=\"236\" fill=\"url(#fi)\"/><g fill=\"none\" stroke=\"#d6f5e6\" opacity=\".16\"><circle cx=\"468\" cy=\"390\" r=\"205\" stroke-width=\"18\"/><circle cx=\"468\" cy=\"390\" r=\"150\" stroke-width=\"5\"/></g><ellipse cx=\"489\" cy=\"424\" rx=\"22\" ry=\"12\" fill=\"url(#pt)\" transform=\"rotate(-22 489 424)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"5.6s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"510\" cy=\"458\" rx=\"34\" ry=\"17\" fill=\"url(#pt)\" transform=\"rotate(-22 510 458)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"6.2s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"531\" cy=\"492\" rx=\"39\" ry=\"19\" fill=\"url(#pt)\" transform=\"rotate(-22 531 492)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"6.8s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"573\" cy=\"560\" rx=\"34\" ry=\"17\" fill=\"url(#pt)\" transform=\"rotate(-22 573 560)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"8.0s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"489\" cy=\"356\" rx=\"22\" ry=\"12\" fill=\"url(#pt)\" transform=\"rotate(22 489 356)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"5.6s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"510\" cy=\"322\" rx=\"34\" ry=\"17\" fill=\"url(#pt)\" transform=\"rotate(22 510 322)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"6.2s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"531\" cy=\"288\" rx=\"39\" ry=\"19\" fill=\"url(#pt)\" transform=\"rotate(22 531 288)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"6.8s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"573\" cy=\"220\" rx=\"34\" ry=\"17\" fill=\"url(#pt)\" transform=\"rotate(22 573 220)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"8.0s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"447\" cy=\"424\" rx=\"22\" ry=\"12\" fill=\"url(#pt)\" transform=\"rotate(22 447 424)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"5.6s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"426\" cy=\"458\" rx=\"34\" ry=\"17\" fill=\"url(#pt)\" transform=\"rotate(22 426 458)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"6.2s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"405\" cy=\"492\" rx=\"39\" ry=\"19\" fill=\"url(#pt)\" transform=\"rotate(22 405 492)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"6.8s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"363\" cy=\"560\" rx=\"34\" ry=\"17\" fill=\"url(#pt)\" transform=\"rotate(22 363 560)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"8.0s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"447\" cy=\"356\" rx=\"22\" ry=\"12\" fill=\"url(#pt)\" transform=\"rotate(-22 447 356)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"5.6s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"426\" cy=\"322\" rx=\"34\" ry=\"17\" fill=\"url(#pt)\" transform=\"rotate(-22 426 322)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"6.2s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"405\" cy=\"288\" rx=\"39\" ry=\"19\" fill=\"url(#pt)\" transform=\"rotate(-22 405 288)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"6.8s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"363\" cy=\"220\" rx=\"34\" ry=\"17\" fill=\"url(#pt)\" transform=\"rotate(-22 363 220)\"><animate attributeName=\"opacity\" values=\"1;.6;1\" dur=\"8.0s\" repeatCount=\"indefinite\" /></ellipse><path d=\"M388 586Q468 612 548 586\" fill=\"none\" stroke=\"#eafff4\" stroke-width=\"20\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M400 588Q468 608 536 588\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".6\"/><path d=\"M388 194Q468 168 548 194\" fill=\"none\" stroke=\"#eafff4\" stroke-width=\"20\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M400 192Q468 172 536 192\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".6\"/><circle cx=\"468\" cy=\"390\" r=\"21\" fill=\"#08110f\"/><path d=\"M468 390L640 560\" stroke=\"#08110f\" stroke-width=\"0\"/><circle cx=\"468\" cy=\"390\" r=\"241\" fill=\"none\" stroke=\"url(#ac)\" stroke-width=\"12\"/><path d=\"M262 272A238 238 0 0 1 440 153\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" opacity=\".55\"/><g fill=\"url(#ac)\" stroke=\"#16292b\" stroke-width=\"2\"><rect x=\"452\" y=\"128\" width=\"32\" height=\"30\" rx=\"5\"/><rect x=\"452\" y=\"622\" width=\"32\" height=\"90\" rx=\"5\"/></g></g><path d=\"M0 812H900V850H0Z\" fill=\"url(#ta)\"/><path d=\"M0 812H900\" stroke=\"#d99a5c\" stroke-width=\"3\" opacity=\".8\"/><path d=\"M0 850H900V1200H0Z\" fill=\"#101f20\"/><g stroke=\"#254341\" stroke-width=\"3\" fill=\"none\"><path d=\"M40 890H290V1160H40ZM330 890H580V1160H330ZM620 890H870V1160H620Z\"/></g><path d=\"M70 812V700H110V812Z\" fill=\"url(#ac)\"/><path d=\"M44 812H136V800H44Z\" fill=\"#2c4043\"/><rect x=\"14\" y=\"640\" width=\"190\" height=\"82\" rx=\"14\" fill=\"url(#ac)\"/><rect x=\"26\" y=\"652\" width=\"120\" height=\"10\" rx=\"5\" fill=\"#fff\" opacity=\".45\"/><path d=\"M204 660H236V702H204Z\" fill=\"url(#la)\"/><circle cx=\"48\" cy=\"690\" r=\"9\" fill=\"#ff7a5a\"><animate attributeName=\"opacity\" values=\"1;.35;1\" dur=\"2.4s\" repeatCount=\"indefinite\" /></circle><path d=\"M418 812V764H520V812Z\" fill=\"url(#la)\"/><path d=\"M384 812H554V800H384Z\" fill=\"#4f3216\"/><path d=\"M396 690Q396 676 410 676H526Q540 676 540 690V764H396Z\" fill=\"url(#la)\"/><path d=\"M396 700H540M396 748H540\" stroke=\"#4f3216\" stroke-width=\"3\"/><circle cx=\"468\" cy=\"724\" r=\"19\" fill=\"#10201f\" stroke=\"#ffe3a3\" stroke-width=\"4\"/><path d=\"M468 708V740\" stroke=\"#eafff4\" stroke-width=\"3\"/><path d=\"M360 672H396V690H360Z\" fill=\"url(#la)\" transform=\"translate(0 8)\"/><path d=\"M404 684H432\" stroke=\"#fff3cf\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".8\"/><path d=\"M236 677H362V689H236Z\" fill=\"url(#ra)\"/><path d=\"M236 683H362\" stroke=\"#eafff4\" stroke-width=\"3\" stroke-dasharray=\"16 12\"><animate attributeName=\"stroke-dashoffset\" values=\"56;0\" dur=\"2.2s\" repeatCount=\"indefinite\" /></path><path d=\"M540 720Q610 706 640 740T700 744\" fill=\"none\" stroke=\"#7a4a3a\" stroke-width=\"9\"/><path d=\"M540 718Q610 704 640 738T700 742\" fill=\"none\" stroke=\"#d99a7a\" stroke-width=\"2\"/><path d=\"M700 812V748Q700 734 716 730V706H748V730Q764 734 764 748V812Z\" fill=\"#9fd6c8\" opacity=\".42\" stroke=\"#c9f2e4\" stroke-width=\"3\"/><path d=\"M704 772H760V808H704Z\" fill=\"#62bfa8\" opacity=\".7\"/><g fill=\"#eafff4\"><circle cx=\"718\" cy=\"800\" r=\"3\"><animate attributeName=\"cy\" values=\"804;774\" dur=\"2.6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"734\" cy=\"800\" r=\"4\"><animate attributeName=\"cy\" values=\"804;774\" dur=\"3.4s\" repeatCount=\"indefinite\"/></circle><circle cx=\"748\" cy=\"800\" r=\"2.5\"><animate attributeName=\"cy\" values=\"804;774\" dur=\"2.1s\" repeatCount=\"indefinite\"/></circle></g><path d=\"M790 812V796H886V812ZM796 796V782H880V796Z\" fill=\"#3b5a72\"/><path d=\"M790 796H886\" stroke=\"#a9c6d6\" stroke-width=\"2\"/><rect y=\"700\" width=\"900\" height=\"500\" fill=\"url(#ba)\"/></svg>",
+ "corps": [
+  {
+   "t": "p",
+   "x": "Londres, vendredi 2 mai 1952. Dans un laboratoire du King's College, Rosalind Franklin et son étudiant Raymond Gosling règlent un petit appareil. Devant l'appareil, pas de visage ni de paysage. Juste une fibre d'ADN, plus fine qu'un millimètre.[1]"
+  },
+  {
+   "t": "p",
+   "x": "Puis ils laissent faire les rayons X. Longtemps. Le film est développé le mardi suivant. Il porte le numéro 51. On y voit une croix de taches, d'une netteté rare."
+  },
+  {
+   "t": "gros",
+   "n": "62 h",
+   "x": "de rayons X pour obtenir une seule image, d'après le carnet de laboratoire de Rosalind Franklin.[1]"
+  },
+  {
+   "t": "h",
+   "x": "Une photo sans objectif"
+  },
+  {
+   "t": "p",
+   "x": "Ce n'est pas une photo au sens habituel. Ce n'est pas non plus une radio de la main, où l'on voit l'ombre des os. Ici, les rayons traversent la fibre et rebondissent sur les atomes.[1]"
+  },
+  {
+   "t": "p",
+   "x": "La fibre contient des centaines de milliers de molécules, presque toutes rangées dans le même sens. Là où la structure se répète, les rayons se renforcent. Ils laissent une tache sur le film. Ailleurs, ils s'annulent.[1] Il faut ensuite remonter des taches à la forme, par le calcul."
+  },
+  {
+   "t": "img",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 600\"><defs></defs><rect width=\"900\" height=\"600\" fill=\"#dfe9e0\"/><text x=\"450\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#14231c\">Éclairer une fibre avec des rayons X</text><rect x=\"40\" y=\"248\" width=\"150\" height=\"100\" rx=\"14\" fill=\"#47605c\"/><rect x=\"190\" y=\"276\" width=\"34\" height=\"44\" fill=\"#c98f42\"/><path d=\"M224 298H440\" stroke=\"#0d5f4a\" stroke-width=\"7\" stroke-dasharray=\"18 12\"><animate attributeName=\"stroke-dashoffset\" values=\"60;0\" dur=\"1.6s\" repeatCount=\"indefinite\" /></path><path d=\"M442 190V406\" stroke=\"#fff\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M442 190V406\" stroke=\"#4a8fb0\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M450 298L706 168\" stroke=\"#0d5f4a\" stroke-width=\"4\" opacity=\".75\" stroke-dasharray=\"12 10\"><animate attributeName=\"stroke-dashoffset\" values=\"44;0\" dur=\"1.6s\" repeatCount=\"indefinite\" /></path><path d=\"M450 298L706 232\" stroke=\"#0d5f4a\" stroke-width=\"4\" opacity=\".75\" stroke-dasharray=\"12 10\"><animate attributeName=\"stroke-dashoffset\" values=\"44;0\" dur=\"1.6s\" repeatCount=\"indefinite\" /></path><path d=\"M450 298L706 364\" stroke=\"#0d5f4a\" stroke-width=\"4\" opacity=\".75\" stroke-dasharray=\"12 10\"><animate attributeName=\"stroke-dashoffset\" values=\"44;0\" dur=\"1.6s\" repeatCount=\"indefinite\" /></path><path d=\"M450 298L706 428\" stroke=\"#0d5f4a\" stroke-width=\"4\" opacity=\".75\" stroke-dasharray=\"12 10\"><animate attributeName=\"stroke-dashoffset\" values=\"44;0\" dur=\"1.6s\" repeatCount=\"indefinite\" /></path><path d=\"M700 130L800 96V500L700 466Z\" fill=\"#14231c\"/><g fill=\"#eafff4\"><ellipse cx=\"761\" cy=\"334\" rx=\"8\" ry=\"6\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"772\" cy=\"370\" rx=\"9\" ry=\"7\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"783\" cy=\"406\" rx=\"10\" ry=\"8\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"761\" cy=\"262\" rx=\"8\" ry=\"6\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"772\" cy=\"226\" rx=\"9\" ry=\"7\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"783\" cy=\"190\" rx=\"10\" ry=\"8\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"739\" cy=\"334\" rx=\"8\" ry=\"6\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"728\" cy=\"370\" rx=\"9\" ry=\"7\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"717\" cy=\"406\" rx=\"10\" ry=\"8\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"739\" cy=\"262\" rx=\"8\" ry=\"6\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"728\" cy=\"226\" rx=\"9\" ry=\"7\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse><ellipse cx=\"717\" cy=\"190\" rx=\"10\" ry=\"8\"><animate attributeName=\"opacity\" values=\".25;1;1;.25\" dur=\"7s\" repeatCount=\"indefinite\" /></ellipse></g><text x=\"116\" y=\"546\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#14231c\">Rayons X</text><text x=\"442\" y=\"546\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#14231c\">Fibre d'ADN</text><text x=\"750\" y=\"546\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#14231c\">Film</text></svg>",
+   "alt": "Un tube envoie des rayons X sur une fibre verticale. Les rayons se séparent et dessinent une croix de points sur un film.",
+   "leg": "Les rayons déviés par la fibre se rejoignent en quelques points précis. Dessin simplifié."
+  },
+  {
+   "t": "p",
+   "x": "Rosalind Franklin a 31 ans. Elle est arrivée au King's College en 1951.[2] Elle découvre vite que l'eau change tout. Dans l'air sec, l'ADN donne une image compliquée, dite forme A. Dans l'air humide, il donne une image plus simple, dite forme B. La photo 51 est la plus belle de la série humide.[1]"
+  },
+  {
+   "t": "h",
+   "x": "Lire une croix"
+  },
+  {
+   "t": "p",
+   "x": "Regardez un ressort de profil. Il dessine un zigzag. Quand des rayons X traversent une forme en zigzag, les taches s'alignent en croix. Une croix, c'est donc la signature d'une hélice.[1]"
+  },
+  {
+   "t": "img",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 600\"><defs></defs><rect width=\"900\" height=\"600\" fill=\"#14231c\"/><text x=\"450\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#fff\">Ce que dit la croix</text><path d=\"M177 130L191 136L207 142L225 148L243 154L259 160L273 166L285 172L292 178L295 184L293 190L288 196L278 202L264 208L248 214L231 220L213 226L196 232L181 238L169 244L160 250L156 256L156 262L160 268L169 274L181 280L196 286L213 292L231 298L248 304L264 310L278 316L288 322L293 328L295 334L292 340L285 346L273 352L259 358L243 364L225 370L207 376L191 382L177 388L165 394L158 400L155 406L157 412L162 418L172 424L186 430L202 436L219 442L237 448L254 454L269 460L281 466L290 472L294 478\" fill=\"none\" stroke=\"#8fe0bf\" stroke-width=\"15\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#ffd27a\" stroke-width=\"5\" stroke-dasharray=\"2 12\" stroke-linecap=\"round\"><path d=\"M225 148L297 185L153 259L297 333L153 407L297 481\"/></g><path d=\"M336 300H440M418 282L440 300L418 318\" stroke=\"#fff\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"670\" cy=\"306\" r=\"186\" fill=\"#06100c\" stroke=\"#47605c\" stroke-width=\"5\"/><g stroke=\"#ffd27a\" stroke-width=\"3\" opacity=\".6\" stroke-dasharray=\"6 9\"><path d=\"M578 158L762 454M762 158L578 454\"/></g><ellipse cx=\"687\" cy=\"333\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"704\" cy=\"360\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"721\" cy=\"387\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"755\" cy=\"441\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><circle cx=\"738\" cy=\"414\" r=\"13\" fill=\"none\" stroke=\"#ff9a78\" stroke-width=\"5\"><animate attributeName=\"opacity\" values=\"1;.2;1\" dur=\"2.4s\" repeatCount=\"indefinite\" /></circle><ellipse cx=\"687\" cy=\"279\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"704\" cy=\"252\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"721\" cy=\"225\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"755\" cy=\"171\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><circle cx=\"738\" cy=\"198\" r=\"13\" fill=\"none\" stroke=\"#ff9a78\" stroke-width=\"5\"><animate attributeName=\"opacity\" values=\"1;.2;1\" dur=\"2.4s\" repeatCount=\"indefinite\" /></circle><ellipse cx=\"653\" cy=\"333\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"636\" cy=\"360\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"619\" cy=\"387\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"585\" cy=\"441\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><circle cx=\"602\" cy=\"414\" r=\"13\" fill=\"none\" stroke=\"#ff9a78\" stroke-width=\"5\"><animate attributeName=\"opacity\" values=\"1;.2;1\" dur=\"2.4s\" repeatCount=\"indefinite\" /></circle><ellipse cx=\"653\" cy=\"279\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"636\" cy=\"252\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"619\" cy=\"225\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><ellipse cx=\"585\" cy=\"171\" rx=\"13\" ry=\"8\" fill=\"#eafff4\"/><circle cx=\"602\" cy=\"198\" r=\"13\" fill=\"none\" stroke=\"#ff9a78\" stroke-width=\"5\"><animate attributeName=\"opacity\" values=\"1;.2;1\" dur=\"2.4s\" repeatCount=\"indefinite\" /></circle><text x=\"225\" y=\"546\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#8fe0bf\">Une hélice, de profil</text><text x=\"670\" y=\"546\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#eafff4\">Une croix sur le film</text><text x=\"670\" y=\"586\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"600\" fill=\"#ff9a78\">Cercle : tache absente</text></svg>",
+   "alt": "À gauche, une hélice vue de profil, en zigzag. À droite, un film rond avec une croix de taches. Quatre petits cercles marquent des taches absentes.",
+   "leg": "Le zigzag de l'hélice devient une croix. La quatrième tache de chaque branche manque. Dessin simplifié."
+  },
+  {
+   "t": "p",
+   "x": "L'image dit encore plus. L'écart entre les taches révèle que dix marches s'empilent à chaque tour. Et dans chaque branche, la quatrième tache manque. Ce vide est un indice. Franklin en déduira que deux chaînes s'enroulent ensemble, décalées l'une de l'autre.[1]"
+  },
+  {
+   "t": "h",
+   "x": "L'image qui change de mains"
+  },
+  {
+   "t": "p",
+   "x": "Franklin est méthodique. Elle consacre les mois suivants à la forme A, plus riche en détails. Celle-là ne ressemble pas clairement à une hélice. Elle rédige même un faux faire-part de décès de l'hélice, pour plaisanter.[3]"
+  },
+  {
+   "t": "p",
+   "x": "Le 30 janvier 1953, James Watson passe au King's College. Il travaille à Cambridge avec Francis Crick, sur le même problème. Maurice Wilkins, un collègue de Franklin, lui montre la photo 51. Elle n'en sait rien.[1][2]"
+  },
+  {
+   "t": "p",
+   "x": "Watson racontera la scène en 1968, dans un livre à succès. À la vue de l'image, dit-il, son cœur s'est emballé.[4] L'anecdote est devenue légende : un homme comprend en une seconde ce qu'une femme avait sous les yeux depuis des mois."
+  },
+  {
+   "t": "mythe",
+   "f": "Franklin n'avait pas saisi ce que montrait sa propre photo.",
+   "v": "Ses carnets racontent autre chose. Selon une étude parue en 2026, elle avait déjà tiré les mesures importantes d'une image précédente, et préparé la photo 51 pour la confirmer.[5]"
+  },
+  {
+   "t": "p",
+   "x": "Le même livre fait de Franklin un portrait peu flatteur. Pour l'historien Alistair Sponsel, il est condescendant et misogyne.[4]"
+  },
+  {
+   "t": "h",
+   "x": "Ce que disent les carnets"
+  },
+  {
+   "t": "p",
+   "x": "Tout repart en 2025. Un centre d'histoire des sciences de Philadelphie acquiert une grande collection sur la biologie moléculaire. Dedans se trouve l'exemplaire de la photo 51 qui appartenait à Franklin elle-même.[5] Alistair Sponsel, qui y travaille, rouvre le dossier."
+  },
+  {
+   "t": "p",
+   "x": "Il signe l'étude avec le biophysicien Brian Sutton. Ils ont relu les carnets, à Philadelphie, à Cambridge et à Londres. Ils ont aussi examiné l'appareil d'origine.[5]"
+  },
+  {
+   "t": "p",
+   "x": "Leur découverte tient à un autre numéro : la photo 49. Franklin y avait déjà repéré la croix, et calculé les principales mesures de l'hélice. Mais une pièce avait glissé dans l'appareil. Elle cachait une partie du film.[5]"
+  },
+  {
+   "t": "p",
+   "x": "La photo 50 n'est qu'un essai. La 51 est une reprise soignée, qui lui a coûté quatre jours de travail en plus.[4] Pour Alistair Sponsel, l'image crie « hélice » parce que Franklin l'a voulu ainsi.[4]"
+  },
+  {
+   "t": "p",
+   "x": "Paul Matthews dirige l'institut qui porte le nom de Rosalind Franklin. Il n'a pas participé à l'étude. Il juge qu'elle rend toute l'histoire plus compréhensible.[4] Les auteurs précisent qu'elle n'enlève rien au travail de Watson et Crick.[5]"
+  },
+  {
+   "t": "frise",
+   "items": [
+    [
+     "1951",
+     "Rosalind Franklin arrive au King's College."
+    ],
+    [
+     "6 mai 1952",
+     "La photo 51 est développée."
+    ],
+    [
+     "30 janvier 1953",
+     "Maurice Wilkins la montre à James Watson."
+    ],
+    [
+     "Mars 1953",
+     "Un brouillon de Franklin juge l'hélice hautement probable."
+    ],
+    [
+     "25 avril 1953",
+     "Plusieurs articles paraissent ensemble dans la revue *Nature*."
+    ],
+    [
+     "Avril 1958",
+     "Rosalind Franklin meurt, à 37 ans."
+    ],
+    [
+     "1962",
+     "Nobel pour Watson, Crick et Wilkins."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "Vol, ou travail d'équipe ?"
+  },
+  {
+   "t": "p",
+   "x": "Le 25 avril 1953, la revue *Nature* publie le modèle de Watson et Crick. Dans le même numéro paraît l'article de Franklin et Gosling, avec leurs mesures.[1] À ce moment, Franklin n'était plus qu'à quelques jours de la solution, estime Brian Sutton.[1]"
+  },
+  {
+   "t": "p",
+   "x": "La photo n'explique pas tout. Watson et Crick avaient aussi reçu un rapport sur les travaux du King's College, transmis par un chercheur de Cambridge, Max Perutz.[3] {{débattu|Pour certains, Franklin a été dépossédée. Les historiens Matthew Cobb et Nathaniel Comfort la décrivent plutôt comme l'une des quatre personnes, à égalité, qui ont résolu l'énigme.}}"
+  },
+  {
+   "t": "p",
+   "x": "Un détail va dans ce sens. En juin 1953, la découverte est présentée au public à la Royal Society, à Londres. Franklin y figure en tête des auteurs.[3]"
+  },
+  {
+   "t": "p",
+   "x": "Rosalind Franklin est morte d'un cancer de l'ovaire, en 1958.[3] Quatre ans plus tard, le prix Nobel a distingué trois hommes. Il n'est pas remis à titre posthume.[2][4] On ne saura donc jamais si le jury l'aurait choisie."
+  },
+  {
+   "t": "p",
+   "x": "Reste une image. Elle ne doit rien au hasard. Quelqu'un avait vu un défaut, et décidé de recommencer."
+  }
+ ],
+ "retenir": "En mai 1952, Rosalind Franklin et Raymond Gosling obtiennent la photo 51, dont la croix révèle l'hélice de l'ADN. Une étude de 2026 montre que c'était la reprise voulue d'une image abîmée, pas un hasard.",
+ "raconter": "La photo la plus célèbre de l'ADN porte le numéro 51. Sur la 49, une pièce de l'appareil avait glissé et cachait une partie de l'image. Rosalind Franklin a donc tout recommencé, avec 62 heures de rayons X.",
+ "quiz": [
+  {
+   "q": "Que signale la croix visible sur la photo 51 ?",
+   "r": [
+    "Une forme en hélice",
+    "Une fibre cassée",
+    "Un défaut du film"
+   ],
+   "b": 0,
+   "x": "Vue de profil, une hélice dessine un zigzag. Avec des rayons X, ce zigzag donne une croix de taches."
+  },
+  {
+   "q": "Pourquoi Franklin a-t-elle refait la photo 49 ?",
+   "r": [
+    "Le film avait été perdu",
+    "La fibre était trop sèche",
+    "Une pièce cachait une partie de l'image"
+   ],
+   "b": 2,
+   "x": "Une pièce avait glissé dans l'appareil. L'étude de 2026 présente la photo 51 comme une reprise planifiée."
+  }
+ ],
+ "sources": [
+  [
+   "The story behind Photograph 51, Brian Sutton, King's College London, 14 avril 2023",
+   "https://www.kcl.ac.uk/the-story-behind-photograph-51"
+  ],
+  [
+   "Rosalind Franklin, World History Encyclopedia, 1er décembre 2025",
+   "https://www.worldhistory.org/article/2845/rosalind-franklin/"
+  ],
+  [
+   "Rosalind Franklin's role revealed, Roger Highfield, Science Museum, 25 avril 2023",
+   "https://blog.sciencemuseum.org.uk/rosalind-franklins-role-revealed-on-the-70th-anniversary-of-the-dna-double-helix-breakthrough/"
+  ],
+  [
+   "One of science's most famous photos was no happy accident, CNN via CP24, 18 décembre 2026",
+   "https://cp24.com/news/world/2026/12/18/one-of-sciences-most-famous-photos-was-no-happy-accident-new-research-contends"
+  ],
+  [
+   "Rosalind Franklin deliberately created Photo 51, King's College London, 9 octobre 2026",
+   "https://www.kcl.ac.uk/news/rosalind-franklin-deliberately-created-photo-51-after-earlier-photograph-revealed-dnas-structure"
+  ]
+ ]
+}
