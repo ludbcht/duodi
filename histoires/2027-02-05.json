@@ -1,0 +1,235 @@
+{
+ "rub": "histoire",
+ "cat": "Comment ça marche",
+ "titre": "Six bips pour mettre le monde à l'heure",
+ "sujet": "Les tops horaires de la BBC, Greenwich, 5 février 1924",
+ "intro": "Un soir de 1924, six petits sons sortent des postes de radio. Ils viennent d'une horloge de Greenwich. Avant eux, une femme vendait l'heure de porte en porte.",
+ "court": [
+  "Le 5 février 1924, à 21 h 30, la radio britannique diffuse six petits sons. Le sixième marque l'heure exacte. Il est donné par une horloge de l'observatoire de Greenwich, reliée à la BBC par un fil de téléphone.",
+  "Avant cela, l'heure juste se vendait. Ruth Belville faisait le tour des horlogers de Londres avec une montre réglée à l'observatoire. Elle a travaillé jusqu'en 1940.",
+  "Depuis 1972, le dernier son est plus long que les autres. Depuis 1990, la BBC fabrique elle-même le signal.",
+  "Mais la radio numérique arrive avec quelques secondes de retard. Le signal est juste, pas toujours votre poste."
+ ],
+ "theme": {
+  "f": "#141a3a",
+  "e": "#f3f4ff",
+  "a": "#ffd27a",
+  "p": "#1f2750",
+  "clair": 0
+ },
+ "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"900\" height=\"1200\" viewBox=\"0 0 900 1200\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"ci\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a0f2c\"/><stop offset=\"0.55\" stop-color=\"#27336b\"/><stop offset=\"1\" stop-color=\"#7d6f9c\"/></linearGradient><radialGradient id=\"lu\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#fdf3d4\" stop-opacity=\"0.55\"/><stop offset=\"1\" stop-color=\"#fdf3d4\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"br\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#c98a6c\"/><stop offset=\"0.45\" stop-color=\"#8f4f48\"/><stop offset=\"1\" stop-color=\"#4d2c3a\"/></linearGradient><linearGradient id=\"pi\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#f6e6cc\"/><stop offset=\"1\" stop-color=\"#a08a94\"/></linearGradient><linearGradient id=\"fe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff0b8\"/><stop offset=\"1\" stop-color=\"#f7a84a\"/></linearGradient><linearGradient id=\"co\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#33456b\"/><stop offset=\"0.25\" stop-color=\"#1b2848\"/><stop offset=\"1\" stop-color=\"#0a1026\"/></linearGradient><linearGradient id=\"c2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141d3c\"/><stop offset=\"1\" stop-color=\"#070b1c\"/></linearGradient><linearGradient id=\"dm\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#9fb0c8\"/><stop offset=\"1\" stop-color=\"#34405f\"/></linearGradient><radialGradient id=\"bo\" cx=\"0.32\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ff9a78\"/><stop offset=\"0.5\" stop-color=\"#d1402f\"/><stop offset=\"1\" stop-color=\"#5f1620\"/></radialGradient><radialGradient id=\"ha\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffc56b\" stop-opacity=\"0.3\"/><stop offset=\"1\" stop-color=\"#ffc56b\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"vl\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#4a4f80\"/><stop offset=\"1\" stop-color=\"#27305a\"/></linearGradient><filter id=\"f\" x=\"-30%\" y=\"-60%\" width=\"160%\" height=\"220%\"><feGaussianBlur stdDeviation=\"10\"/></filter></defs><rect width=\"900\" height=\"1200\" fill=\"#0a1026\"/><rect width=\"900\" height=\"760\" fill=\"url(#ci)\"/><circle cx=\"474\" cy=\"323\" r=\"1.6\" fill=\"#fff\" opacity=\"0.7\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"9s\" repeatCount=\"indefinite\" /></circle><circle cx=\"6\" cy=\"183\" r=\"2.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"82\" cy=\"181\" r=\"2.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"745\" cy=\"204\" r=\"1.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"742\" cy=\"226\" r=\"1.2\" fill=\"#fff\" opacity=\"0.5\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"4s\" repeatCount=\"indefinite\" /></circle><circle cx=\"135\" cy=\"269\" r=\"2.2\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"392\" cy=\"392\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"5s\" repeatCount=\"indefinite\" /></circle><circle cx=\"743\" cy=\"225\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"406\" cy=\"153\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"4s\" repeatCount=\"indefinite\" /></circle><circle cx=\"900\" cy=\"220\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"142\" cy=\"22\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"871\" cy=\"67\" r=\"2.2\" fill=\"#fff\" opacity=\"0.5\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"8s\" repeatCount=\"indefinite\" /></circle><circle cx=\"202\" cy=\"113\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"136\" cy=\"286\" r=\"1.2\" fill=\"#fff\" opacity=\"0.9\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"7s\" repeatCount=\"indefinite\" /></circle><circle cx=\"550\" cy=\"111\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"654\" cy=\"57\" r=\"2.2\" fill=\"#fff\" opacity=\"0.9\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"8s\" repeatCount=\"indefinite\" /></circle><circle cx=\"736\" cy=\"31\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"620\" cy=\"86\" r=\"2.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"589\" cy=\"27\" r=\"1.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"242\" cy=\"92\" r=\"2.2\" fill=\"#fff\" opacity=\"0.9\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"6s\" repeatCount=\"indefinite\" /></circle><circle cx=\"865\" cy=\"355\" r=\"2.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"704\" cy=\"54\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"598\" cy=\"197\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"588\" cy=\"391\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"336\" cy=\"10\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"7s\" repeatCount=\"indefinite\" /></circle><circle cx=\"276\" cy=\"176\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"105\" cy=\"274\" r=\"1.2\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"573\" cy=\"229\" r=\"1.6\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"254\" cy=\"299\" r=\"2.2\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"236\" cy=\"59\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"880\" cy=\"296\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"175\" cy=\"364\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"5s\" repeatCount=\"indefinite\" /></circle><circle cx=\"269\" cy=\"94\" r=\"1.2\" fill=\"#fff\" opacity=\"0.9\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"4s\" repeatCount=\"indefinite\" /></circle><circle cx=\"62\" cy=\"240\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"4s\" repeatCount=\"indefinite\" /></circle><circle cx=\"817\" cy=\"191\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"284\" cy=\"80\" r=\"1.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"712\" cy=\"70\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"720\" cy=\"297\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"173\" cy=\"349\" r=\"2.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"623\" cy=\"263\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"283\" cy=\"280\" r=\"1.2\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"840\" cy=\"53\" r=\"1.2\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"207\" cy=\"100\" r=\"1.6\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"558\" cy=\"208\" r=\"1.2\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"607\" cy=\"144\" r=\"2.2\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"29\" cy=\"307\" r=\"2.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"536\" cy=\"279\" r=\"2.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"67\" cy=\"339\" r=\"2.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"65\" cy=\"381\" r=\"1.2\" fill=\"#fff\" opacity=\"0.9\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"4s\" repeatCount=\"indefinite\" /></circle><circle cx=\"716\" cy=\"261\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"652\" cy=\"382\" r=\"1.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"382\" cy=\"134\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"747\" cy=\"303\" r=\"2.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"36\" cy=\"328\" r=\"2.2\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"694\" cy=\"219\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"5s\" repeatCount=\"indefinite\" /></circle><circle cx=\"34\" cy=\"321\" r=\"1.2\" fill=\"#fff\" opacity=\"0.5\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"6s\" repeatCount=\"indefinite\" /></circle><circle cx=\"639\" cy=\"250\" r=\"2.2\" fill=\"#fff\" opacity=\"0.9\"/><circle cx=\"720\" cy=\"48\" r=\"1.6\" fill=\"#fff\" opacity=\"0.5\"/><circle cx=\"8\" cy=\"247\" r=\"1.6\" fill=\"#fff\" opacity=\"0.9\"><animate attributeName=\"opacity\" values=\".9;.25;.9\" dur=\"7s\" repeatCount=\"indefinite\" /></circle><circle cx=\"489\" cy=\"80\" r=\"1.2\" fill=\"#fff\" opacity=\"0.7\"/><circle cx=\"170\" cy=\"250\" r=\"170\" fill=\"url(#lu)\"/><circle cx=\"170\" cy=\"250\" r=\"44\" fill=\"#fdf3d4\"/><g fill=\"#e4d5b4\" opacity=\".7\"><circle cx=\"156\" cy=\"240\" r=\"9\"/><circle cx=\"184\" cy=\"262\" r=\"12\"/><circle cx=\"180\" cy=\"230\" r=\"5\"/></g><g fill=\"#8b86b5\" opacity=\".38\" filter=\"url(#f)\"><path d=\"M-80 380Q120 340 380 372T900 352Q640 410 380 398T-80 380Z\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;70 0;0 0\" dur=\"90s\" repeatCount=\"indefinite\" /></path><path d=\"M420 190Q640 164 980 196Q740 226 420 190Z\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-50 0;0 0\" dur=\"75s\" repeatCount=\"indefinite\" /></path></g><path d=\"M0 640V606H40V590H70V612H110V570H118V552L126 530L134 552V570H142V606H190V596H230V560Q252 530 274 560V604H330V616H900V700H0Z\" fill=\"url(#vl)\" opacity=\".85\"/><path d=\"M560 640V606H610V590H650V612H700V578H716V606H770V592H800V612H850V598H900V700H560Z\" fill=\"url(#vl)\" opacity=\".85\"/><g fill=\"#ffd58a\"><rect x=\"10\" y=\"640\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"29\" y=\"620\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"48\" y=\"624\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"67\" y=\"626\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"86\" y=\"618\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"105\" y=\"619\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"124\" y=\"615\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"143\" y=\"619\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"162\" y=\"616\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"181\" y=\"617\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"200\" y=\"635\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"219\" y=\"618\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"238\" y=\"613\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"660\" y=\"641\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"677\" y=\"645\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"694\" y=\"624\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"711\" y=\"635\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"728\" y=\"617\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"745\" y=\"627\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"762\" y=\"612\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"779\" y=\"628\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"796\" y=\"645\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"813\" y=\"624\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"830\" y=\"612\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"847\" y=\"640\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"864\" y=\"628\" width=\"4\" height=\"5\" opacity=\".8\"/><rect x=\"881\" y=\"613\" width=\"4\" height=\"5\" opacity=\".8\"/></g><path d=\"M0 760Q160 690 300 660Q450 632 610 660Q760 690 900 780V1200H0Z\" fill=\"url(#co)\"/><path d=\"M0 760Q160 690 300 660Q450 632 610 660\" fill=\"none\" stroke=\"#8fa0d0\" stroke-width=\"3\" opacity=\".6\"/><path d=\"M92 660V729\" stroke=\"#0b1228\" stroke-width=\"7\"/><g fill=\"#1b2748\"><circle cx=\"92\" cy=\"660\" r=\"46\"/><circle cx=\"60\" cy=\"676\" r=\"32\"/><circle cx=\"124\" cy=\"674\" r=\"33\"/></g><path d=\"M46 658A46 46 0 0 1 92 614\" fill=\"none\" stroke=\"#7385bb\" stroke-width=\"3\" opacity=\".55\"/><path d=\"M198 640V694\" stroke=\"#0b1228\" stroke-width=\"5\"/><g fill=\"#1b2748\"><circle cx=\"198\" cy=\"640\" r=\"36\"/><circle cx=\"173\" cy=\"653\" r=\"25\"/><circle cx=\"223\" cy=\"651\" r=\"26\"/></g><path d=\"M162 638A36 36 0 0 1 198 604\" fill=\"none\" stroke=\"#7385bb\" stroke-width=\"3\" opacity=\".55\"/><path d=\"M742 668V731\" stroke=\"#0b1228\" stroke-width=\"6\"/><g fill=\"#1b2748\"><circle cx=\"742\" cy=\"668\" r=\"42\"/><circle cx=\"713\" cy=\"683\" r=\"29\"/><circle cx=\"771\" cy=\"681\" r=\"30\"/></g><path d=\"M700 666A42 42 0 0 1 742 626\" fill=\"none\" stroke=\"#7385bb\" stroke-width=\"3\" opacity=\".55\"/><path d=\"M842 700V781\" stroke=\"#0b1228\" stroke-width=\"8\"/><g fill=\"#1b2748\"><circle cx=\"842\" cy=\"700\" r=\"54\"/><circle cx=\"804\" cy=\"719\" r=\"38\"/><circle cx=\"880\" cy=\"716\" r=\"39\"/></g><path d=\"M788 697A54 54 0 0 1 842 646\" fill=\"none\" stroke=\"#7385bb\" stroke-width=\"3\" opacity=\".55\"/><ellipse cx=\"450\" cy=\"570\" rx=\"330\" ry=\"210\" fill=\"url(#ha)\"/><path d=\"M262 664V520H330V664ZM570 664V520H638V664Z\" fill=\"url(#br)\"/><path d=\"M254 520H338V508H254ZM562 520H646V508H562Z\" fill=\"url(#pi)\"/><path d=\"M330 664V462L362 440H538L570 462V664Z\" fill=\"url(#br)\"/><path d=\"M362 440V664M538 440V664\" stroke=\"#3d2232\" stroke-width=\"3\" opacity=\".6\"/><path d=\"M322 462L360 434H540L578 462V472H322Z\" fill=\"url(#pi)\"/><path d=\"M362 434V416H538V434Z\" fill=\"url(#pi)\"/><g stroke=\"#8b7380\" stroke-width=\"3\"><path d=\"M374 418V432\"/><path d=\"M387 418V432\"/><path d=\"M400 418V432\"/><path d=\"M413 418V432\"/><path d=\"M426 418V432\"/><path d=\"M439 418V432\"/><path d=\"M452 418V432\"/><path d=\"M465 418V432\"/><path d=\"M478 418V432\"/><path d=\"M491 418V432\"/><path d=\"M504 418V432\"/><path d=\"M517 418V432\"/><path d=\"M530 418V432\"/></g><path d=\"M337 612V500Q349.5 484 362 500V612Z\" fill=\"#f0dcc4\"/><path d=\"M342 609V502Q349.5 490 357 502V609Z\" fill=\"url(#fe)\"/><path d=\"M342 522H357\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M342 545H357\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M342 567H357\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M342 590H357\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M349.5 495V609\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M379 614V490Q401.0 474 423 490V614Z\" fill=\"#f0dcc4\"/><path d=\"M384 611V492Q401.0 480 418 492V611Z\" fill=\"url(#fe)\"/><path d=\"M384 515H418\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M384 540H418\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M384 564H418\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M384 589H418\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M401.0 485V611\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M429 614V490Q451.0 474 473 490V614Z\" fill=\"#f0dcc4\"/><path d=\"M434 611V492Q451.0 480 468 492V611Z\" fill=\"url(#fe)\"/><path d=\"M434 515H468\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M434 540H468\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M434 564H468\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M434 589H468\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M451.0 485V611\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M479 614V490Q501.0 474 523 490V614Z\" fill=\"#f0dcc4\"/><path d=\"M484 611V492Q501.0 480 518 492V611Z\" fill=\"url(#fe)\"/><path d=\"M484 515H518\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M484 540H518\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M484 564H518\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M484 589H518\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M501.0 485V611\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M539 612V500Q551.5 484 564 500V612Z\" fill=\"#f0dcc4\"/><path d=\"M544 609V502Q551.5 490 559 502V609Z\" fill=\"url(#fe)\"/><path d=\"M544 522H559\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M544 545H559\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M544 567H559\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M544 590H559\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M551.5 495V609\" stroke=\"#8f4f48\" stroke-width=\"2\"/><path d=\"M322 628H578V640H322Z\" fill=\"url(#pi)\"/><path d=\"M266 508V450H326V508Z\" fill=\"url(#br)\"/><path d=\"M260 450H332V442H260Z\" fill=\"url(#pi)\"/><path d=\"M268 442Q270 412 296 404Q322 412 324 442Z\" fill=\"url(#dm)\"/><rect x=\"287\" y=\"464\" width=\"18\" height=\"28\" fill=\"url(#fe)\"/><rect x=\"286\" y=\"556\" width=\"20\" height=\"40\" fill=\"url(#fe)\"/><path d=\"M574 508V450H634V508Z\" fill=\"url(#br)\"/><path d=\"M568 450H640V442H568Z\" fill=\"url(#pi)\"/><path d=\"M576 442Q578 412 604 404Q630 412 632 442Z\" fill=\"url(#dm)\"/><rect x=\"595\" y=\"464\" width=\"18\" height=\"28\" fill=\"url(#fe)\"/><rect x=\"594\" y=\"556\" width=\"20\" height=\"40\" fill=\"url(#fe)\"/><path d=\"M296 404V372M284 378L296 370L308 378\" stroke=\"#c9d0e6\" stroke-width=\"3\" fill=\"none\"/><path d=\"M604 404V278\" stroke=\"#d8dcec\" stroke-width=\"5\"/><path d=\"M590 282H618M597 272V290M611 272V290\" stroke=\"#d8dcec\" stroke-width=\"3\"/><circle cx=\"604\" cy=\"372\" r=\"23\" fill=\"url(#bo)\"/><path d=\"M581 372H627\" stroke=\"#5f1620\" stroke-width=\"2\" opacity=\".6\"/><path d=\"M236 664H664V676H236Z\" fill=\"#c9b3ac\"/><path d=\"M236 676H664V712Q450 690 236 712Z\" fill=\"#553443\"/><path d=\"M706 820V580M686 592H726M884 960V706M856 722H912\" stroke=\"#080d20\" stroke-width=\"9\"/><path d=\"M702 820V580M879 960V706\" stroke=\"#5f70a6\" stroke-width=\"2\"/><path d=\"M578 470Q640 560 706 590Q790 690 884 720Q940 770 980 790\" fill=\"none\" stroke=\"#05081a\" stroke-width=\"4\"/><path d=\"M578 470Q640 560 706 590Q790 690 884 720Q940 770 980 790\" fill=\"none\" stroke=\"#a9b6e0\" stroke-width=\"1.500\"/><circle r=\"7\" fill=\"#ffe79a\" cx=\"600\" cy=\"500\"><animate attributeName=\"opacity\" values=\"1;.25;1\" dur=\"6s\" repeatCount=\"indefinite\" begin=\"0s\"/></circle><circle r=\"7\" fill=\"#ffe79a\" cx=\"650\" cy=\"556\"><animate attributeName=\"opacity\" values=\"1;.25;1\" dur=\"6s\" repeatCount=\"indefinite\" begin=\"1s\"/></circle><circle r=\"7\" fill=\"#ffe79a\" cx=\"706\" cy=\"590\"><animate attributeName=\"opacity\" values=\"1;.25;1\" dur=\"6s\" repeatCount=\"indefinite\" begin=\"2s\"/></circle><circle r=\"7\" fill=\"#ffe79a\" cx=\"770\" cy=\"662\"><animate attributeName=\"opacity\" values=\"1;.25;1\" dur=\"6s\" repeatCount=\"indefinite\" begin=\"3s\"/></circle><circle r=\"7\" fill=\"#ffe79a\" cx=\"830\" cy=\"700\"><animate attributeName=\"opacity\" values=\"1;.25;1\" dur=\"6s\" repeatCount=\"indefinite\" begin=\"4s\"/></circle><circle r=\"11\" fill=\"#ffe79a\" cx=\"884\" cy=\"720\"><animate attributeName=\"opacity\" values=\"1;.25;1\" dur=\"6s\" repeatCount=\"indefinite\" begin=\"5s\"/></circle><path d=\"M0 900Q220 800 470 836T900 900V1200H0Z\" fill=\"url(#c2)\"/><path d=\"M0 1010Q300 940 560 980T900 1000V1200H0Z\" fill=\"#060917\"/><path d=\"M398 712Q420 760 360 820Q310 870 330 940L420 940Q400 870 450 820Q500 760 470 712Z\" fill=\"#6c6f9a\" opacity=\".28\"/><g stroke=\"#0a1026\" stroke-width=\"5\"><path d=\"M40 856V902\"/><path d=\"M110 832V878\"/><path d=\"M180 815V861\"/><path d=\"M620 820V866\"/><path d=\"M690 835V881\"/><path d=\"M760 850V896\"/><path d=\"M830 868V914\"/></g></svg>",
+ "corps": [
+  {
+   "t": "p",
+   "x": "Mardi 5 février 1924, à Londres. Il est presque 21 h 30. Des familles sont assises autour du poste de radio. L'astronome royal Frank Dyson parle au micro. Il raconte l'histoire de l'observatoire de Greenwich. Puis il compte, de un à six.[1]"
+  },
+  {
+   "t": "p",
+   "x": "Au sixième son, il est exactement 21 h 30. Pour la première fois, la BBC diffuse ses six tops horaires.[1][3] Ils sonnent encore aujourd'hui. Les Britanniques les appellent les *pips*."
+  },
+  {
+   "t": "h",
+   "x": "Quand l'heure se voyait de loin"
+  },
+  {
+   "t": "p",
+   "x": "Savoir l'heure exacte a longtemps été un luxe. Or les marins en avaient un besoin vital : sans elle, impossible de bien calculer leur position en mer. En 1833, l'observatoire de Greenwich installe donc une grosse boule sur un mât. À 13 heures, elle tombe. Depuis le fleuve, les équipages règlent leurs montres.[2][3] La boule tombe encore chaque jour.[3]"
+  },
+  {
+   "t": "p",
+   "x": "Le télégraphe prend ensuite le relais, le long des voies ferrées. Mais un abonnement coûte cher. Et au début du XXe siècle, les journaux londoniens se plaignent des « horloges menteuses ».[1] D'une rue à l'autre, elles ne disent pas la même chose."
+  },
+  {
+   "t": "h",
+   "x": "La dame qui vendait l'heure"
+  },
+  {
+   "t": "p",
+   "x": "Une famille en a fait son métier. En 1836, John Belville, assistant à l'observatoire, commence à porter l'heure en ville.[4][5] Sa veuve continue après lui. En 1892, leur fille Ruth reprend la tournée.[4]"
+  },
+  {
+   "t": "p",
+   "x": "Chaque lundi, elle va à Greenwich. Elle prend le thé avec le portier. On compare sa montre à l'horloge officielle, et on lui remet un certificat. Puis elle passe chez ses clients, des horlogers surtout, qui règlent leurs pendules sur la sienne. Ils sont trente à quarante.[4]"
+  },
+  {
+   "t": "p",
+   "x": "La montre a un nom : Arnold, comme l'horloger qui l'a fabriquée, John Arnold. Elle donne l'heure à un dixième de seconde près.[4]"
+  },
+  {
+   "t": "barres",
+   "titre": "Le prix de l'heure exacte, en livres par an",
+   "items": [
+    [
+     "Ruth Belville",
+     4,
+     "environ 4",
+     1
+    ],
+    [
+     "La Poste britannique",
+     15,
+     "15",
+     0
+    ]
+   ],
+   "note": "D'après l'article de Wikipédia sur Ruth Belville."
+  },
+  {
+   "t": "p",
+   "x": "En 1908, le dirigeant d'une société concurrente se moque d'elle en public. Il trouve sa méthode dépassée, et insinue qu'elle doit ses clients à son charme. Le *Times* publie le discours. Résultat : de la publicité gratuite, dira-t-elle, et davantage de ventes.[5]"
+  },
+  {
+   "t": "h",
+   "x": "L'horloge au bout du fil"
+  },
+  {
+   "t": "p",
+   "x": "Au début des années 1920, la radio arrive dans les maisons. La jeune BBC cherche à donner l'heure. En 1922, elle imite les cloches de Big Ben avec des carillons, dans son studio.[1] En 1923, l'horloger Frank Hope-Jones compte à voix haute les cinq dernières secondes avant 22 heures. C'est le soir du passage à l'heure d'été.[1]"
+  },
+  {
+   "t": "p",
+   "x": "L'idée plaît. John Reith, le patron de la BBC, veut le meilleur signal possible. Il s'adresse à Frank Dyson. Celui-ci accepte de relier une horloge de l'observatoire à la radio.[1] {{débattu|Le musée de Greenwich met en avant la suggestion de Hope-Jones. D'autres sources attribuent l'idée à Dyson et à Reith, sans le citer.}}"
+  },
+  {
+   "t": "img",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 600\"><defs></defs><rect width=\"900\" height=\"600\" fill=\"#eef0fb\"/><text x=\"450\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" font-weight=\"700\" fill=\"#141a3a\">Du balancier à la radio</text><rect x=\"60\" y=\"100\" width=\"200\" height=\"390\" rx=\"14\" fill=\"#6d3f2c\"/><rect x=\"76\" y=\"116\" width=\"168\" height=\"358\" rx=\"8\" fill=\"#2a1a1a\"/><circle cx=\"160\" cy=\"196\" r=\"66\" fill=\"#fff8e6\" stroke=\"#c9974a\" stroke-width=\"7\"/><g stroke=\"#2a1a1a\" stroke-width=\"4\"><path d=\"M160 138V148\" transform=\"rotate(0 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(30 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(60 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(90 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(120 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(150 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(180 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(210 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(240 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(270 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(300 160 196)\"/><path d=\"M160 138V148\" transform=\"rotate(330 160 196)\"/></g><path d=\"M160 196V232\" stroke=\"#2a1a1a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M160 196L118 176\" stroke=\"#2a1a1a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M160 210V146\" stroke=\"#c0392b\" stroke-width=\"3\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 160 196\" to=\"360 160 196\" dur=\"60s\" repeatCount=\"indefinite\"/></path><g><path d=\"M160 268V408\" stroke=\"#d9b46a\" stroke-width=\"6\"/><circle cx=\"160\" cy=\"418\" r=\"26\" fill=\"#e3b658\" stroke=\"#8d6420\" stroke-width=\"3\"/><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-13 160 268;13 160 268;-13 160 268\" dur=\"2s\" repeatCount=\"indefinite\" calcMode=\"spline\" keyTimes=\"0;.5;1\" keySplines=\".45 0 .55 1;.45 0 .55 1\"/></g><rect x=\"222\" y=\"398\" width=\"30\" height=\"16\" fill=\"#c0392b\"/><path d=\"M252 406H340Q400 406 400 340T470 290H640\" fill=\"none\" stroke=\"#39427a\" stroke-width=\"7\"/><path id=\"w\" d=\"M252 406H340Q400 406 400 340T470 290H640\" fill=\"none\"/><circle cx=\"252\" cy=\"406\" r=\"13\" fill=\"#f2a62a\" stroke=\"#fff\" stroke-width=\"3\"><animateMotion dur=\"1s\" repeatCount=\"indefinite\" path=\"M0 0H88Q148 0 148 -66T218 -116H388\"/></circle><path d=\"M640 190Q640 130 740 130T840 190V470H640Z\" fill=\"#7a4630\"/><path d=\"M658 196Q658 148 740 148T822 196V330H658Z\" fill=\"#e9c98c\"/><g stroke=\"#7a4630\" stroke-width=\"7\"><path d=\"M680 180V326\"/><path d=\"M700 166V326\"/><path d=\"M720 166V326\"/><path d=\"M740 166V326\"/><path d=\"M760 166V326\"/><path d=\"M780 166V326\"/><path d=\"M800 180V326\"/></g><circle cx=\"692\" cy=\"400\" r=\"24\" fill=\"#2a1a1a\"/><circle cx=\"788\" cy=\"400\" r=\"24\" fill=\"#2a1a1a\"/><path d=\"M692 400V382M788 400L776 388\" stroke=\"#e9c98c\" stroke-width=\"5\"/><text x=\"160\" y=\"546\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#141a3a\">Un contact</text><text x=\"450\" y=\"546\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#141a3a\">Une impulsion</text><text x=\"740\" y=\"546\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"600\" fill=\"#141a3a\">Un son</text></svg>",
+   "alt": "À gauche, une horloge murale avec un balancier qui touche un contact. Au centre, un fil porte une impulsion. À droite, un poste de radio ancien.",
+   "leg": "Le balancier ferme un contact, le fil transporte une impulsion, la radio en fait un son. Dessin simplifié."
+  },
+  {
+   "t": "p",
+   "x": "Le principe est simple. L'horloge a un balancier. Un contact électrique s'ouvre et se ferme à son rythme. Chaque impulsion part dans une ligne de téléphone. À la BBC, un appareil la transforme en son.[1][2]"
+  },
+  {
+   "t": "p",
+   "x": "Cette horloge avait déjà beaucoup voyagé. La maison Dent l'avait construite pour observer le passage de Vénus devant le Soleil, en 1874. Elle était allée jusqu'en Nouvelle-Zélande, puis à la Barbade et en Irlande.[1] Cinquante ans plus tard, elle réglait les pendules des salons."
+  },
+  {
+   "t": "p",
+   "x": "Et la facture ? En 1937, la marine britannique, qui gère l'observatoire, réclame de l'argent à la BBC pour ce service. Elle ne sera jamais payée.[3]"
+  },
+  {
+   "t": "h",
+   "x": "Ce que dit le sixième bip"
+  },
+  {
+   "t": "p",
+   "x": "Les tops ne sonnent pas après l'heure. Ils la préparent. Le premier tombe cinq secondes avant. Le sixième tombe pile. Et c'est son début qui compte, pas sa fin.[2]"
+  },
+  {
+   "t": "img",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 600\"><defs></defs><rect width=\"900\" height=\"600\" fill=\"#141a3a\"/><text x=\"450\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#fff\">L'heure exacte est au début du sixième</text><path d=\"M60 360H840\" stroke=\"#6f7cc0\" stroke-width=\"4\"/><rect x=\"100\" y=\"220\" width=\"14\" height=\"140\" rx=\"5\" fill=\"#9db4ff\"><animate attributeName=\"opacity\" values=\"1;1;.45;.45\" keyTimes=\"0;0.06;.14;1\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"104\" y=\"408\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#9db4ff\">55</text><rect x=\"228\" y=\"220\" width=\"14\" height=\"140\" rx=\"5\" fill=\"#9db4ff\"><animate attributeName=\"opacity\" values=\"1;1;.45;.45\" keyTimes=\"0;0.06;.14;1\" dur=\"8s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><text x=\"232\" y=\"408\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#9db4ff\">56</text><rect x=\"356\" y=\"220\" width=\"14\" height=\"140\" rx=\"5\" fill=\"#9db4ff\"><animate attributeName=\"opacity\" values=\"1;1;.45;.45\" keyTimes=\"0;0.06;.14;1\" dur=\"8s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"360\" y=\"408\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#9db4ff\">57</text><rect x=\"484\" y=\"220\" width=\"14\" height=\"140\" rx=\"5\" fill=\"#9db4ff\"><animate attributeName=\"opacity\" values=\"1;1;.45;.45\" keyTimes=\"0;0.06;.14;1\" dur=\"8s\" begin=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"488\" y=\"408\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#9db4ff\">58</text><rect x=\"612\" y=\"220\" width=\"14\" height=\"140\" rx=\"5\" fill=\"#9db4ff\"><animate attributeName=\"opacity\" values=\"1;1;.45;.45\" keyTimes=\"0;0.06;.14;1\" dur=\"8s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"616\" y=\"408\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#9db4ff\">59</text><rect x=\"740\" y=\"220\" width=\"70\" height=\"140\" rx=\"5\" fill=\"#ffd27a\"><animate attributeName=\"opacity\" values=\"1;1;.45;.45\" keyTimes=\"0;0.1;.14;1\" dur=\"8s\" begin=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"744\" y=\"408\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#ffd27a\">00</text><path d=\"M740 150V206M728 192L740 208L752 192\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"740\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" font-weight=\"600\" fill=\"#fff\">Heure juste</text><g><path d=\"M0 200V372\" stroke=\"#ff8f7a\" stroke-width=\"5\"/><animateTransform attributeName=\"transform\" type=\"translate\" from=\"100 0\" to=\"1124 0\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"60\" y=\"486\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"32\" font-weight=\"600\" fill=\"#9db4ff\">Cinq tops courts : un dixième de seconde</text><text x=\"60\" y=\"540\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"32\" font-weight=\"600\" fill=\"#ffd27a\">Un top long : une demi-seconde</text></svg>",
+   "alt": "Une ligne de temps avec cinq barres fines, de la seconde 55 à la seconde 59, puis une barre large à la seconde zéro. Une flèche montre le début de la barre large.",
+   "leg": "Un curseur parcourt les six tops. L'heure exacte est au bord gauche du dernier."
+  },
+  {
+   "t": "p",
+   "x": "À l'origine, les six sons sont identiques. En 1972, le dernier passe d'un dixième de seconde à une demi-seconde.[3] La raison est astronomique. Cette année-là, le monde adopte un temps réglé sur les horloges atomiques. Comme la Terre tourne un peu irrégulièrement, on ajoute parfois une seconde. Ces jours-là, il y a sept tops. Le son long évite de se tromper : c'est toujours lui, l'heure.[2]"
+  },
+  {
+   "t": "gros",
+   "n": "7",
+   "x": "tops au lieu de six, quand on ajoute une seconde à la journée."
+  },
+  {
+   "t": "p",
+   "x": "À l'antenne, c'est aussi un petit jeu d'équilibre. Les animateurs doivent se taire avant le premier top. Parler par-dessus porte même un nom, que l'on peut traduire par « s'écraser sur les tops ». La chaîne Radio 4 est la plus stricte.[2]"
+  },
+  {
+   "t": "h",
+   "x": "Plus précis que votre radio"
+  },
+  {
+   "t": "frise",
+   "items": [
+    [
+     "1833",
+     "La boule de Greenwich donne l'heure aux navires."
+    ],
+    [
+     "1836",
+     "John Belville commence à porter l'heure en ville."
+    ],
+    [
+     "5 février 1924",
+     "Première diffusion des six tops."
+    ],
+    [
+     "1940",
+     "Ruth Belville prend sa retraite, à plus de 80 ans."
+    ],
+    [
+     "1972",
+     "Le sixième top s'allonge."
+    ],
+    [
+     "5 février 1990",
+     "Derniers tops envoyés par l'observatoire."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Le 5 février 1990, l'observatoire envoie ses derniers tops, 66 ans jour pour jour après les premiers.[1] Depuis, la BBC s'en charge. Une horloge atomique travaille dans le sous-sol de son siège, à Londres.[2][3]"
+  },
+  {
+   "t": "p",
+   "x": "Le signal part donc très juste. Il arrive moins bien. La radio numérique doit coder le son, l'envoyer, puis le décoder. Cela prend quelques secondes.[2] Sur un téléphone ou un ordinateur, les tops annoncent une heure déjà passée."
+  },
+  {
+   "t": "mythe",
+   "f": "Un signal aussi officiel ne se trompe jamais.",
+   "v": "Le 17 septembre 2008, à 8 heures, les tops sont partis avec six secondes de décalage. Et il y en avait sept. Il a suffi d'éteindre la machine, puis de la rallumer.[2][3]"
+  },
+  {
+   "t": "p",
+   "x": "Et la dame de Greenwich ? Les tops ne l'ont pas arrêtée. L'horloge parlante non plus, en 1936. Ruth Belville a continué sa tournée jusqu'en 1940, dans une ville en guerre. Elle est morte en 1943. On raconte que la montre Arnold était près de son lit.[4]"
+  }
+ ],
+ "retenir": "Le 5 février 1924, la BBC diffuse pour la première fois six tops horaires, donnés par une horloge de Greenwich. L'heure exacte est au début du sixième. Depuis 1972, il est plus long que les autres.",
+ "raconter": "À Londres, Ruth Belville vendait l'heure. Chaque lundi, elle réglait sa montre à l'observatoire de Greenwich, puis passait chez ses clients. La radio donnait l'heure depuis 1924, mais elle a continué jusqu'en 1940, à plus de 80 ans.",
+ "quiz": [
+  {
+   "q": "À quel moment précis est-il l'heure exacte ?",
+   "r": [
+    "À la fin du premier top",
+    "Au début du sixième top",
+    "À la fin du sixième top"
+   ],
+   "b": 1,
+   "x": "Les cinq premiers tops préparent l'oreille. L'heure juste est au tout début du dernier."
+  },
+  {
+   "q": "Pourquoi le dernier top est-il plus long depuis 1972 ?",
+   "r": [
+    "Pour couvrir les bruits de la ligne",
+    "Pour le distinguer quand on ajoute une seconde",
+    "Pour imiter Big Ben"
+   ],
+   "b": 1,
+   "x": "Quand une seconde est ajoutée, il y a sept tops. Le son long marque toujours l'heure."
+  }
+ ],
+ "sources": [
+  [
+   "The BBC pips and the Royal Observatory Greenwich Time Service, Royal Museums Greenwich",
+   "https://www.rmg.co.uk/stories/time/bbc-pips-royal-observatory-greenwich-time-service"
+  ],
+  [
+   "Greenwich Time Signal, Wikipédia, consulté le 1er janvier 2027",
+   "https://en.wikipedia.org/wiki/Greenwich_Time_Signal"
+  ],
+  [
+   "Why does BBC Radio 4 broadcast the pips at the top of the hour?, Country Life, 13 janvier 2024",
+   "https://www.countrylife.co.uk/out-and-about/why-does-bbc-radio-4-broadcast-the-pips-at-the-top-of-the-hour-264125"
+  ],
+  [
+   "Ruth Belville, the Greenwich Time Lady, Royal Museums Greenwich, 8 mars 2023",
+   "https://www.rmg.co.uk/stories/time/greenwich-time-lady-ruth-belville"
+  ],
+  [
+   "Ruth Belville, Wikipédia, consulté le 1er janvier 2027",
+   "https://en.wikipedia.org/wiki/Ruth_Belville"
+  ]
+ ]
+}
